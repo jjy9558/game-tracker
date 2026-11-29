@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "games": [
     {
       "id": "azur-promilia",
@@ -19,6 +19,16 @@
       "releaseNote": "한국·일본·대만·중국 출시. 영어판은 2027년 여름 오픈 베타 예정",
       "confidence": "high",
       "news": [
+        {
+          "date": "2026-11-29",
+          "title": "아주르 프로밀리아, 삼성과의 협업으로 갤럭시 최고 매출 1위 - Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBSOEk2Y1B5SEdkYjFDR2hRN1A4dUhxSTJTa2RKcjlYVVRSVnlRT0hYc1RDSkw2VGtMeVVR?oc=5"
+        },
+        {
+          "date": "2026-11-29",
+          "title": "넥슨 '쌍두마차' 통했다…템빨·아주르, 구글·갤럭시 매출 1위 - 월요신문",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sWWVYY1dkZ21TcEtoR1ZJc2ZRWkRhUFY4a2NnVjVPbEdhMTJGeVVja1V1SUo1LTMweGc1RkI1bjRJbFdlNzNlX1c2TmtFNGhTcW85bEhMdXl6U1FyU2VObDNEdGdkM2FPSUE?oc=5"
+        },
         {
           "date": "2026-11-28",
           "title": "[체험기] '아주르 프로밀리아', 미소녀와 '키보'가 빚어낸 판타지 세계 - 뷰어스",
@@ -45,6 +55,31 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QblRWSFNVLUdLUEZpSVFwOGZ6WGM2d3ZZWHd1TC1od1Z4UXBHZmVIUktoTG1WZFo4OVBBTThtZWNLZHh0SGN0Q0QzZDUwTzctQm16bUpwdDZqQWlJVjNoTkxfWXdLdHloSlhsNw?oc=5"
         },
         {
+          "date": "2026-11-28",
+          "title": "[포토] 아주르 프로밀리아, 오프라인에서 한국 성림자들과 만나다 - 디스이즈게임",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DelNpM3JVS3p3UkRyY2ozbUVHc0lLQ0hOUnh4eE4wUllSamVxa0Z6SnpFck9ldTNoX2Z1Sm8yRDRkTC1sUmtiVjJkZ0dMS01xNl9UNw?oc=5"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "[아주르 프로밀리아] 출시 이후 매출 200억 원 넘었다 - 게임톡",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85UV9tZjFCd2t5OElWX1BnQWpjZGlhbmIzeGZSNFVKcUtRSVNXM044a2hEZmZUaHhiMHU2NU42VDIyUHdnMEFuNXhrVDY1TjAxZGJ1UHRWUkxZSVBIOGlwQXB2QTI5SGoydmhDLQ?oc=5"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "템빨 구글 매출 3위...넥슨 신작 2종 흥행 돌풍 - 게임와이",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04VWt1NnRvUWpEV0piVnN6LXFzdXpncUlGZFN2VWItV2Z4ZWdibHFkX05COXFFQkdaRHh2LUpOaGxST1gydTN5UmRjck9FNzlwSndGRkcwVEpNVG1YSm1NTm9GRHNaZ9IBakFVX3lxTE5VMU9XWlBoOHdadi13dnJFMFJrb193QW53aC16RU0zZHNhM3lRRld3eVVIbmxCbjd1NlJYSVVkd2t4b0daN3pJeTBISG5tUklRWGhsR2JPWmNKZ0FtUXkwck1hR21ENGxEdnc?oc=5"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "\"'배추닭'이 반겨주는 피자 가게\"…'아주르 프로밀리아' 반올림피자 뜨거운 팝업 현장! - AP신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyQjh4U1R4YmY2TVdxalBFamdNRXdaM0Y4a0NHY2NwamFRcjVxckRvcEdzZ1FoS2xSRFM2Z01xVUpWRTdYNXBqbzl1U0xRUElJRWZqd2FBSWZUS3JPbmFuRWV5ampsRm1w?oc=5"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "[포토] \"성림자님, 피자 드세요!\" 서초에 뜬 '아주르' 도산소옥·샬레 - 월요신문",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IREw1NHo1Tm5uUW05OU91bTRSMUw5eGY4WHFoMmxfd2xaRFJid2tQSFhibE4zQVFNOFhnWUFvcWY3SkdWRHpfMmYzZk9yLVVNY1FvbUhweWtfQ2dSeVBuNExJSkc1VU1vMkE?oc=5"
+        },
+        {
           "date": "2026-11-27",
           "title": "모험 하나만으로도 즐거운 신세계 '아주르 프로밀리아' - 플레이포럼",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HSjgwVmFIaXdPdGhia2NwOXhFZkNBNnRVVUE4ZkdhUG9lUTBxSTFaTXFUZExOVHV0OUpRMEFfSDc1UW1XYjM5SWdoVDNOYWdYQjdBbVBhSGZRUnBxTTQ2SFNhcVBYVUlidjY4VA?oc=5"
@@ -58,41 +93,6 @@
           "date": "2026-11-27",
           "title": "아주르 프로밀리아 소과금 유저를 위한 '가성비' 가이드 - 게임플",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kR3lWWXQtX05mdGZyNmxXZFhFVlhIZEx6WDFNUm9fUm5tUFE0UUxBV0h0MXVOcTNIeHJmY2RSYWJRV0dxRmZ5bTNCLWNVa2tkNVQzQWRHbzVZQ0pSbjBDMWNKdlo4Y3oxeE9nVg?oc=5"
-        },
-        {
-          "date": "2026-11-27",
-          "title": "넥슨, '템빨·아주르' 잇단 출격…외부 IP로 라인업 넓힌다 - 서울파이낸스",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kLW5uMU1qeGJFWUxSQWV3VWhPRzJKdnRWb0c4RFpGeEZ0dXFuZFNwZEpaS0JoSzFBWXJqV3Fjd1RYdGZLckw4MktuU0k5dHZfRGRqa3I0a1RwelhDSWJDY1ZEdVRRbzdabGc?oc=5"
-        },
-        {
-          "date": "2026-11-27",
-          "title": "'아주르' 이동의 차원이 달라지는 15레벨 '날탈' 팬텀플라이 얻는 법 - 플레이포럼",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMNWFZN0xGUGNmM193S0dwRnZpOFRkRlpXdHBFS2lhdEgtNVpnSDg5WFpSd01sa2RLTUdSWTFsQzhaaVNKLWUyd1drZk9fTVZCX2M3bEJ0TlpFSWVuU1FRbkN5Q0ZzbUUyUlItTA?oc=5"
-        },
-        {
-          "date": "2026-11-27",
-          "title": "[김 기자의 겜 어때?] 넥슨 '아주르 프로밀리아'…캐릭터에 끌리고 수집에 빠지다 - 1코노미뉴스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwTm1Ya2FmLWlMUDBtZFdEc3JvNnNzaWlWU0JBTEY1VGFFV2pIcTZvTW9sTDBPOHVXblozZzBYSkpERmJnQ2lKUFFkX0NzVk1VdkRjUHVEdkxCaWJkaU5sV0hOT2N2MlplZmF4SWZlU28?oc=5"
-        },
-        {
-          "date": "2026-11-27",
-          "title": "‘아주르 프로밀리아’ 도산소옥 파티…5성 멧사 연계 : 기업·산업 - 재경일보",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UelhoSlczcnhzS2ZwZWRSZk5FaEZoZmZhcXlzMnVPTWxQMTVlRUF4bWo3bjlScFZpTkdBd2duZ1JrbXo4ajJJUjdOUQ?oc=5"
-        },
-        {
-          "date": "2026-11-27",
-          "title": "中 게임에 힘 실은 넥슨에 중소개발사 불만 고조 - 디일렉",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZUVJMY1I3UUd1Tzl5cGpnM1B2N1hycnBZenhhcFlwZmxZNHAxWnMtLXZuQUFGTkp0ZlNrMF9qS05EZTd4cUF4ZXR5amVJQUVoX3ZyQ2Rja29Kbnd5NndhejhYSjFtdw?oc=5"
-        },
-        {
-          "date": "2026-11-27",
-          "title": "전 세계가 인정한 '아주르 프로밀리아' 리세마라 1위 캐릭터 - 게임와이",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Cc0NYWF93NFVGVEMxemV6ZGNNcmdpOVRqNWd2SmRjNEM5dVdoR3F0N3dOYWZ3RzlYOXFYaTBNWVFOZDNPdjJfUUdiUjRWR0k0TkN5RmQyN3FGZE1PVUFMYmdFX0pVQdIBakFVX3lxTE5BNmE5c0hvMlNyc0FHVGhKRjRtdTktRGJIMklfTnZBY0RqOEU4NWNOc1B1SGd1U05iaktjblU5RkJaZ1cwOWhhbUpjY292Q2ZUemw3aFR0c1lxSUxXSFBPQ3hQLWpjNWdLN2c?oc=5"
-        },
-        {
-          "date": "2026-11-27",
-          "title": "넥슨 아주르 프로밀리아 정식 출시…AGF 참가 : 산업 - 재경일보",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VWUFNdXhCOURiUHNOSjVPNjN5bFZ5NTZFWnhUcGl1bjVmNmVuelR2N1FHSGJjUEtFMzROd0JUZHQySmo3ZG9VNTdiMA?oc=5"
         }
       ]
     },
