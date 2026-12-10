@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "games": [
     {
       "id": "azur-promilia",
@@ -19,6 +19,31 @@
       "releaseNote": "한국·일본·대만·중국 출시. 영어판은 2027년 여름 오픈 베타 예정",
       "confidence": "high",
       "news": [
+        {
+          "date": "2026-12-10",
+          "title": "아주르 프로밀리아 복잡한 장비 파밍, 이렇게만 하세요 - 게임플",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fdVdJc2pEUVRqRElHOVp4M1BlV0NBLUF5OG42aElqYUlEV2lkUEFldTY3T080RlFweUxDOFE2UFVpdDdjNFFnZWxsU2xpN3FxZkhqQXRWTzV0TWRrcHJaeE5XUzhpM1hJbl8wag?oc=5"
+        },
+        {
+          "date": "2026-12-10",
+          "title": "넥슨 '아주르 프로밀리아', 팬텀플라이로 보는 키보 육성과 인자작 - 게임뷰",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWd1JLbW1saWtuamktUHBOcGVvclpaM1dYdWJEWlFISmJNa2EwaTdReGZCdEY2X3U4TWh5OW0xT3Y4WElfOENGTlVWT3pzSzN2R1ZnZEhuTS03alJ6bEtFSEhVWU1ZRWx6T0E?oc=5"
+        },
+        {
+          "date": "2026-12-10",
+          "title": "[아주르 프로밀리아] 시즌 패스 5성 영자 고민 해결해 드려요 - 게임톡",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jbS1UTXpPNUU3dnRMemNnekVEUHFMY0ZUR2s4T3Z2b0tvYjFnOXZSNlFQcUZQM2FtdWdRTGdHV0lIeS01dlZ4ZW1la0hxSUgwMFJUZzlkS05oSDdlVnRtYkx4enM5cGNiekFJZA?oc=5"
+        },
+        {
+          "date": "2026-12-10",
+          "title": "아주르 프로밀리아 대세 키보, '흑백무안' - 게임플",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82ajJSWXVpUTdhMXBfa28tQk9JN19ld2tocVBqcEh4NlJmREF3WTJCcFFXTXZPMDRXQmo5dWJjSVR4eURzUzR2aUFseEliR2JfUmxxS0pMazBSVnNJa1F5Rmw4WVR2WG1WUnAzbQ?oc=5"
+        },
+        {
+          "date": "2026-12-09",
+          "title": "[아주르 프로밀리아] 초월 딜러들을 살려다오 - Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5hbnYzNzFTVmJWenVzWHFybmxQVFk4bVV4MWVNOWREbTNTNGFudEd3QmRlUW5XZ3RIeEhr?oc=5"
+        },
         {
           "date": "2026-12-08",
           "title": "[리뷰] 오픈월드 탐험과 키보 육성의 재미가 즐겁다…'아주르 프로밀리아' - 녹색경제신문",
@@ -68,31 +93,6 @@
           "date": "2026-12-08",
           "title": "\"이런 것도 있네\"...아주르 프로밀리아의 모험 속 숨겨진 재미 - 플레이포럼",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03OU02VEZtODVaajAxd0gwcl8yU2hNZUpRZFg2YzZKb1pKeEc5VXJ6Z3Zncm5tUmtLdVN5S3dNVU1lbzRxc2hnYjh2ZWY2RlZ3TzgwT1MxVDBiUlZVdWNOTENyS1B5aXBNT2RBNQ?oc=5"
-        },
-        {
-          "date": "2026-12-08",
-          "title": "[아주르 프로밀리아] 도산소옥 성능이 진짜 안 좋은 거라고? - 게임톡",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iSUxTTWZWcXBqNjVMMnU1c3hvSFBjRjBtU0lnamxxWm95bDhGNTZUdnZmcFJ0dDEyNmhJZDJHQlZtQ09TOFN3a2w3bkphSkkzMjRtazN6ZUFmd3g4ME5hR1FHWkJXcDZlSFJkYg?oc=5"
-        },
-        {
-          "date": "2026-12-08",
-          "title": "[AGF 2026] [현장] 팬들의 사랑이 현실로…’AGF 2026’서 눈길 끈 ‘아주르 프로밀리아’의 2차 창작존 - 게임와이",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKei1IOURsUEpzd2NBTXV6R0xPN3RiOXVzTTlWcFEybkRGUHc0MVMzelMtUldlNzd1MnpRSEhrOVpGOTVjX1l4bEMxU2w0LVZvZVJua2ZDR1hWZWdrdVBtNjNSclEwOU3SAWtBVV95cUxOSUxleVhIYXp3czZVYnJRblVSYnYwMFVENlRSak96amtoTktiOWxyX1Y4MWtidGFXekk2T0dMT0ZkNWhhZEhZQmV5YU8zS2FvRk9UYmRqVkJUV2tNRkRvbnFJUmZNaDRDTWx6SQ?oc=5"
-        },
-        {
-          "date": "2026-12-07",
-          "title": "[ZD e게임] 넥슨 '아주르 프로밀리아', 팬심 꽉 잡았다…모바일 조작은 숙제 - 지디넷코리아",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jczB0ai0zUDNDLWVadklpWFNIVHFuUm9nSnFjWVQyd0pvbTBVdDZTVEl6WGc1dHNmOEVTTC1tVy05RC14cVR5aE9JUHU5dmdJNGpOLWJn?oc=5"
-        },
-        {
-          "date": "2026-12-07",
-          "title": "[AGF 26] 도산소옥이 가득, 아주르 프로밀리아 2차 창작 조명 - 게임메카",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGNnpRbWZHUlBua2YyRElIMGM0a0QwVVhiNFhWMG9hUXFQRG1ZNkdnNm9UbFhtNV9NTWVNdWhKM3pRYmxiZU1CREVSZU5aWmZpV0tOQXdHaUFjMk3SAVtBVV95cUxQRjZ6UW1mR1JQbmtmMkRJSDBjNGtEMFVYYjRYVjBvYVFxUERtWTZHZzZvVGxYbTVfTU1lTXVoSjN6UWJsYmVNQkRFUmVOWlpmaVdLTkF3R2lBYzJN?oc=5"
-        },
-        {
-          "date": "2026-12-07",
-          "title": "넥슨 ‘아주르 프로밀리아’, 팬 창작물로 AGF 현장 채웠다 - 시사캐스트",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xakM1ekFPc1QtNjR0N2NrT25ZeFFuWnZEc1oyaFBsNTRrYjRfbUhYM2tiWGNPak11VndMeHVlYlM5NDc4cTAxa0pDdFhpTGZyek1TSmllVkhCTjF2Wi11cFpwZE1CWEpF?oc=5"
         }
       ]
     },
@@ -170,6 +170,16 @@
       "confidence": "high",
       "news": [
         {
+          "date": "2026-12-10",
+          "title": "명탐정이 되기 위한 첫걸음, '실버 팰리스' 출시 전 필독 사항 - 플레이포럼",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaOGtsYWhISHJlVk1vYk4xVk5sZnJpc25pNGF0dFd5a1MtR0k2Skt1VkpUU0VubGhkYjdMNHZ2MDdfLVZ6Zjg0RS1sSmRhSWlfZFNMMklDdVBpejdULThTR0hqYlNvMTBZSGxqOQ?oc=5"
+        },
+        {
+          "date": "2026-12-10",
+          "title": "[실버 팰리스] 사전예약 3500만 돌파 “이 정도면 기대작 맞죠?” - 게임톡",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HM1F6cmI4R2wxZlBTS0gyU0F0M2F4TlRrOVQ1UUp5dTVKN2Y3OVdLY2V0UHdNU1NHZy1jUWtjeUFRRHhxWUQxaHM2aWlSRlpIUEx4aGZNdzZ3Q0RqSEM3cVJhNEJaaFFZS2FXSA?oc=5"
+        },
+        {
           "date": "2026-12-09",
           "title": "엘리멘타, ‘실버 팰리스’ 14일 정식 출시 앞두고 출시·협업 계획 공개 - 메트로신문",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPbHE3djNjTUU3UzV4LW1qZHBqWHpnMEpMQkVNSXdTUnpQXzFhZUtGSFRqczVpNUQ3ZEd5Y2tHSU9aLVRvQjlGSXhvMy1GYnM2cVNadWJSTWhWN1VnS2Q2UA?oc=5"
@@ -178,6 +188,11 @@
           "date": "2026-12-08",
           "title": "실버 팰리스 - 게임 캘린더 - 인벤",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SdjAwMmFfRGhId0thT1JpcU1TWE5aejFtRGl3LU42THVnZHV1VFRKcmw2czFtZWFkTTY0WnlsYzg2dXdId0RkM3ZtNmVNMzFXeld4QkxTUm51dXJ0Q1dRRQ?oc=5"
+        },
+        {
+          "date": "2026-12-08",
+          "title": "\"본편보다 재밌어 보인다\"...실버 팰리스 멀티 '탐욕의 저택' - 게임와이",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qOHlYQ0lfWHZXMFBDUFJVSWVEWW1YNXlqQlVIWFc0bk0tX005aHc3cTZjMzE0VldQN3czMmRfODQ3Z19POEJIV1RqWXhrQkdJLWI2TnpXUHhMNXBzUng3ZTVBR0FUaGM?oc=5"
         },
         {
           "date": "2026-12-07",
@@ -228,21 +243,6 @@
           "date": "2026-12-07",
           "title": "엘리멘타, 신작 '실버 팰리스' AGF에서도 주목 - 게임뷰",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jd1F0SGZxeEVra0dpbFd5OGVyNVJMaU1tZ1hQOXFHVEpkTm1ncUhPWWQyaXdIY2JuLW43X1ZBd2RUS2U0eUc4VUZkWWdGdDVIS3p2cENKOWF2RnMwVlFsUTVfMTZWUGxSbHc?oc=5"
-        },
-        {
-          "date": "2026-12-07",
-          "title": "실버 팰리스, 뽑기 100번...신시아 2세는 출석으로 '겟' - 게임와이",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05RVBSenRKOThWQThWS2Q4RE5zRmliNXAwamdtRTFkeXBxUXJZeTZ5bmVTcUUxWkVMbHVwTS1pcUtiZG1BMVUwWmFnYUNjX1d3b2ViUG1XdnoxSjdIMlA4RlI4cl8wd3BycTdZ0gFrQVVfeXFMTTlFUFJ6dEo5OFZBOFZLZDhETnNGaWI1cDBqZ21FMWR5cHFRcll5NnluZVNxRTFaRUxsdXBNLWlxS2JkbUExVTBaYWdhQ2NfV3dvZWJQbVd2ejFKN0gyUDhGUjhyXzB3cHJxN1k?oc=5"
-        },
-        {
-          "date": "2026-12-07",
-          "title": "사전예약 3000만명 ‘실버 팰리스’ 14일 출시 - 포인트데일리",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GdnBkZ09qT3JsbXFTLXFraVpxbWNRN1dzSGVRTlhGSWhMdGZxNFRKeURpSUFBaUpUbDRqSU9GaDJiX2RJa2F1Y1pKeDczYTBfZ0Q1TWZzSXNkMzluWDJ5aGtBaXp4UmNtMUdkeF94dE7SAXRBVV95cUxQZVYxSXBPRkNhaFVyOTVTTW5hRFB0eWhQTVFrN1A2T0NaQkV1ZjlmbndiMHFraThJWGxCaklXenNVVkJId3cwTEpHSS0zdTEyUWxPZVo0aENQb3BiOWU0MEhzNmMyWUFWeDU4THhxN0RzeVNtUA?oc=5"
-        },
-        {
-          "date": "2026-12-07",
-          "title": "빅토리아 도시 뒤흔들 ‘리퀴드 실버’…‘실버 팰리스’ 14일 상륙 - 한스경제",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MdkNxWC1BdHdPVTVtajFmVDF0a3BqT2xja3VpTnktZDk0dk5JSHRYZTdHRERnWGpscWpnSUNXTnEtc284a2ZXMFh2RFdTS0haZXB0Vm0zSURTM2l3UGlWaFZKZmxLemd0Q3ZZ?oc=5"
         }
       ]
     },
