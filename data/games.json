@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "games": [
     {
       "id": "azur-promilia",
@@ -119,6 +119,11 @@
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FeTB6c2VHcEV2clJZOEpVR290dGtSODJZM0RRTmtnUjhRVFZaU1RkVEV3Zlg4bFdSYU9mOXdxbUh2X1VsbkRWLUZfcUs4TGQzQWR5bk5fcnM2Y2hTYkE?oc=5"
         },
         {
+          "date": "2026-12-08",
+          "title": "연운, TGA 2026 최고의 모바일 게임 후보 선정 - 인벤",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6N0ZwUXJjX3owamFubWZjVXhKLUhOcjlJRDFSV2NvdnFWdzdnMlI0T2hYN0xBLXFUOXViMlBVd0xldFFXZS0tWTRGY2pwV0RLQksyMmRKcnpJNjNUZERYRFpxVHY4eUJ1WnZBanJJTm9DZw?oc=5"
+        },
+        {
           "date": "2026-09-03",
           "title": "넷이즈 '무한대', 게임스컴서 공개한 살아있는 오픈월드 - 게임뷰",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyNk05Qi1GMkF4Q2dSR0x6TUZrRU5zd0FIYm1DSzB0cTlLWEd5WGZOU19TQzdYYVI0a0tMVEZMOEVfdmRPckFWcDEwa2x2STd0Y3drY28xSFpNdm5oVlRlZTFMV0tBYlpyWlE?oc=5"
@@ -169,6 +174,11 @@
       "releaseNote": "글로벌 정식 출시 (PC·PS5·iOS·Android). 12/4~6 AGF 2026 스폰서 참가, 사전예약 진행 중",
       "confidence": "high",
       "news": [
+        {
+          "date": "2026-12-12",
+          "title": "엘리멘타 '실버 팰리스' PC방 한 달 이벤트 '풍성' - 게임와이",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jdUREd2ZzaVZVV0FGemp3VEFQcDFXbTBOaEpMSlo4TWF2NF9pTWlxcUlzbERPM3FCajZ4d3FsVXU1NjU2SkQ4TGJicHIwZTM1cmN2YW0xMWZ3NERoQkFVelFaX05tSkFGZXpB0gFrQVVfeXFMTWN1RER3ZnNpVlVXQUZ6andUQVBwMVdtME5oSkxKWjhNYXY0X2lNaXFxSXNsRE8zcUJqNnh3cWxVdTU2NTZKRDhMYmJwcjBlMzVyY3ZhbTExZnc0RGhCQVV6UVpfTm1KQUZlekE?oc=5"
+        },
         {
           "date": "2026-12-11",
           "title": "엘리멘타 ‘실버 팰리스’, 글로벌 사전예약 3500만명 돌파 - 지디넷코리아",
@@ -238,11 +248,6 @@
           "date": "2026-12-11",
           "title": "일주일 새 1천만 명↑...'실버 팰리스' 사전예약 3500만 - 게임와이",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nOXBCbzZqNERrNmg4czFxUW5lUS1jakFrSGQtU0pBRF9TV0JBMWZUTWJvVUlDT2RQclVsQXJoY0hZUUNaTXQwRXhLMElxdjNHVjZEZktzb0hiOEppaVQwanlpMXdlVDDSAWtBVV95cUxPT2l0R29IN3pWNzFfcnY1cHN2czR2YmgzUGdQQVVRWWNlaUFaekdTSG03eUxtMUdROHpJX1ZQWU5DT1ZsTUJack9RSXNrd2xjRnljVk80QXlab2VWcVdxbEV6OHdsVWlkM3luOA?oc=5"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "엘리멘타, 'TGA 2026'서 오픈월드 탐정 ARPG '실버 팰리스' 신규 예고편 공개 - 게임 포커스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IM0psU3hFck52RnlsTXhYNHhPN0Y2aDFtX2tnbFFKN3hsdWlONVU1UG9renpGMVFvRVlYX0xGT1JBU01kLUpOSG1nWFctVmJ4OWVoQV9ZNmR4T0s0aDZHdQ?oc=5"
         }
       ]
     },
