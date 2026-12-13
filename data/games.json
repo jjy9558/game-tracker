@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "games": [
     {
       "id": "azur-promilia",
@@ -19,6 +19,16 @@
       "releaseNote": "한국·일본·대만·중국 출시. 영어판은 2027년 여름 오픈 베타 예정",
       "confidence": "high",
       "news": [
+        {
+          "date": "2026-12-13",
+          "title": "[넥슨] '빈딕투스: 디파잉 페이트' PC·콘솔 공개 테스트…'낙원' 내년 3월 글로벌 베타테스트…'아주르 프로밀리아' 짱오락실 8개 매장과 협업…'퍼스트 디센던트' 3대3 경쟁 콘텐츠 '콜로세움-A' 추가 - 웹이코노미",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQdzhRUTZoVFhOdXFJME1SMi01Yko5OHV3dGVvTmRhdk85NXhlWF92TUk4SVVQMEh6UWI0WVA3TjYxX2dHTzFiMm4tRGZJZFd3bVRvUGczeEt0YjRBb0hfMFVBWFhIeTlpcEw2MWJOclp3QQ?oc=5"
+        },
+        {
+          "date": "2026-12-13",
+          "title": "[업뎃 브리프] 웹젠 ‘R2’, 리부트 서버 초기화 앞두고 캐릭터명 선점 진행 外 - 워크투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kRkF0Zmk3LXRRTC16aHU3bklxRGJHUEVTS3hCSkctR1A1NWJDRUtfVE9Fc1lpTDFqTDJYMWZFbUtqWUV5Q09HVU9rOTB4ektrNUFsd3pUZERvLWZxSnRjMzh6WTdUZlZVUGE4Mg?oc=5"
+        },
         {
           "date": "2026-12-11",
           "title": "넥슨 '아주르 프로밀리아', 짱오락실과 협업…한정 경품 출시 - 뉴스핌",
@@ -83,16 +93,6 @@
           "date": "2026-12-11",
           "title": "광산 캐야겠지? 아주르 프로밀리아 키보 대전 공략 - 게임플",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0RHptZDZLbGZSUUd4cEhtNXJuTTVDcnpxOUdNRGhLU25BbTl6bmpoN0hMaWhNQ1RHVVB2dERUREdWdzg0OENFTjQ5ZmlkU21Ib3BucmhoYTVPdzR3MVdRRWN1amhTbE95eDNLVQ?oc=5"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "넥슨, '아주르 프로밀리아' 오프라인 접점 확대···짱오락실과 협업 - 뉴스프리존",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tVlN0UjhvWHFvSWk2ZEJ1ZzNHU3h3NU15a25rWExaMDROR1FpUElzWHUyVmdpWEVSc3BwZl9icHpCV180Z0JNbV81QkltZ3FYb0lQSjh0RUhFZVZROVJUQUVtYWl5UXltbHF5YXV3VjFxNVZMdmhJ0gF3QVVfeXFMTS1WU3RSOG9YcW9JaTZkQnVnM0dTeHc1TXlrbmtYTFowNE5HUWlQSXNYdTJWZ2lYRVJzcHBmX2JwekJXXzRnQk1tXzVCSW1ncVhvSVBKOHRFSEVlVlE5UlRBRW1haXlReW1scXlhdXdWMXE1Vkx2aEk?oc=5"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "아주르 프로밀리아, 짱오락실 컬래버레이션 실시 - 베타뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBraVNLc1l1b255R2pzbEFQanpVaEhIUnNSakNCaXhBbF90R21KY2N3ZDNManRxNXMyMGtieGRNMjExT1UzMFhMTm1wcEV0RjA5d3V3N19aNHNaV2wtYnFCUU5xdFQ?oc=5"
         }
       ]
     },
