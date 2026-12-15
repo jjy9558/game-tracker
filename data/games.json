@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "games": [
     {
       "id": "azur-promilia",
@@ -19,6 +19,31 @@
       "releaseNote": "한국·일본·대만·중국 출시. 영어판은 2027년 여름 오픈 베타 예정",
       "confidence": "high",
       "news": [
+        {
+          "date": "2026-12-15",
+          "title": "'숙제 대신 나만의 일상을...' 아주르 프로밀리아 오픈 월드 생태계 - 게임어바웃",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TQzhiVmJmQ1Z3aTRiNGk5X05pU2lFTkRYR3RVNzRUNEVFZDlVSlRBX05adDhoUTllTl9FNHBLUmFtcXpuV2FLekt1dTZ0eWJ1RGUyWGF0QW9mdENMbjlOTHZSc0hfeThJUXhR0gFvQVVfeXFMT2paajY5VjBTMmktZnQ1NGJmaFJRTUUxdkp2MDdfRTdxTnk5emlhdXFxS055V0R2UjJYWTQ5ekhjMWM1SnB3QnFCUkxxVUdpX1FOU0lWekZlZFpGRlRnalROSjdZWGpzZGV2RTdiVFE0?oc=5"
+        },
+        {
+          "date": "2026-12-15",
+          "title": "中 대형 서브컬처 신작 공습...국내 게임사 '개성'으로 '맞불' - 테크M",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XMXEzWTA4U0FPRHpZZ2xmS0lWNjhFWnZNU1Bhc2lwRFZSYlc2Sl94Z21Zb1hRRTV5amlILUkyaGM1cFh5cGNsakZPSHV5eHVDTUpQOUZRSHZZMWNKdjl0T2JvWTVWQdIBakFVX3lxTFBDMV9saVJQU2ZrT0lhTWUxZUw5TlhadGd3cW5TcjQ1M3V6WmFFMkdwUEZaWlJESkdxZTlvWFcxMmx6SWw1TnZpUkpmV3lOZ0ZkRFhjUERpekdQYkl3MmFUNlZoaGQtcHV3OVE?oc=5"
+        },
+        {
+          "date": "2026-12-15",
+          "title": "「아주르 프로밀리아」 | 1장 3막 별의 도약 하이라이트 Type.II - Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Vd2JROTVpcnRxNkRWWFhxTkZ5TmNTaVRJUG8wS0NvZVlYWGtnTGtVTmc1VEVjRmtkZEJ3?oc=5"
+        },
+        {
+          "date": "2026-12-15",
+          "title": "中 서브컬처 게임 잇단 상륙…'실버 팰리스'도 韓 시장 공략 - 더퍼블릭",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xUnR1OVRBTUhPdzFmR0QyRFNITTJiZmh1VDdXWDllWXdQZUVlZGdYQjdXX3Z6Q3k2eHVEcXlfekkxaFBiYmNiQjJfRnpadDFfWmNoZkVCLVZabWMyY1lsRnhFTHp0WHVVNWRZ0gFvQVVfeXFMT1VWejM0SFA0eUYzQVhxdUFBc2o5bThuVHp6YkZIV0dabTZPMVk0Z3VYUXhYM3NqSGxmY1ExY21ad0gtaWthdWRtc2c3LWJCUjZuMHdtZUZUVmdiVlBtZnQxM2VoSGVxLTBxd3Y3bGFn?oc=5"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "[주간] 도산소옥 17일 고친다...'아주르' 전원에 상시 5성 선택권 - 게임와이",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DVkFjS2NCZWJXNWxENVM0X0VSTTVpaExfeWhpWUM3NGV2QV9IeTJOelhOMHF6NWFhSnhHb1dCdDN4d3Q5X2VpeUVhSDJta1gtWTlJOGxVb2d0UFFXZU5obmM1bXBNNHPSAWtBVV95cUxPQWQ0cHp2WHNzV3VDaGNCdHZIMmhvLXIwRXBTNFM5WkhMWHBTUUhCX3h6TndKYXQ5X1QxUWNkN0JhSkNveGZqQndGejhwZy0ySjRxYmY0eTI4NW1fcmVwWkdvU2l0RU9YSTJlTQ?oc=5"
+        },
         {
           "date": "2026-12-13",
           "title": "[넥슨] '빈딕투스: 디파잉 페이트' PC·콘솔 공개 테스트…'낙원' 내년 3월 글로벌 베타테스트…'아주르 프로밀리아' 짱오락실 8개 매장과 협업…'퍼스트 디센던트' 3대3 경쟁 콘텐츠 '콜로세움-A' 추가 - 웹이코노미",
@@ -68,31 +93,6 @@
           "date": "2026-12-11",
           "title": "넥슨 ‘아주르 프로밀리아’ 전국 짱오락실 8곳과 협업 - NSP통신",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtQ210QnhvdFg1R3RuQm1DSnlpWG9uT01HT0p6YWctMk9ZOTM2Sm5JdzljUEktd3Z1azZZTXZBRjFvRlpNWHdUZEZNc2IyQ1Itenk0LWFIc0FyZmtLLTJ6Zw?oc=5"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "아주르 프로밀리아, 오락실 브랜드 ‘짱오락실’ 컬래버 실시 - PNN",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00Z3VYWmM0RTRaOUJjRGYycUJDNkI4a3ltaWs1YnNlUGZlZ1RsMXNGSDdHamhlNzYyWkRESndCUjc3eHpOSFVmaHJVUWlQU3d0ai1NSTZMTlhOSmxyYmpHdG03dHVRSlFi?oc=5"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "넥슨 ‘아주르 프로밀리아’, 전국 짱오락실 8곳서 컬래버레이션 - 서울타임즈뉴스",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCUElhUl9SUXItaWdqOEVDZVRNWUdScWtNMFpmV3ltMXUwUkR0dHJNTHM3YXk4RTY3Qk1NQnRDVHFwNkZ6VGhJbF85Q29XTWhWNVJIVmE2MWY3SjdLb0hiUllBR3hHREI5d2dN?oc=5"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "넥슨 '아주르 프로밀리아' 짱오락실 컬래버 - 더게임스",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KTUg4M2pIcHQzOFJJUkd5QzVIM2ZPaHFDV3FRcW85ZEZiM3o0MG5KYzkzRklyd2sxVEktYTg3VnJLQTZBMG9OR0hESUctU1NIVlZpX0dUS2NobXo4NG1KX052Q1d4ZXN2Q05vTg?oc=5"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "넥슨, 신작 ‘아주르 프로밀리아’ 짱오락실과 오프라인 협업 - 로이슈",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sWUtzYjdObkF0OEpFMkJrNzIyMmtPTnlINDJielluV0dRT0EwWnp2SVZVazVRT1JmSzI0ejBKUlFZRFJmWVB4eEZ4VHRtT01ITXJPOURmRUtCaldhY245MWlycG5mNHNLQmd0SzhEakhtZDQyRDNHbGVR?oc=5"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "광산 캐야겠지? 아주르 프로밀리아 키보 대전 공략 - 게임플",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0RHptZDZLbGZSUUd4cEhtNXJuTTVDcnpxOUdNRGhLU25BbTl6bmpoN0hMaWhNQ1RHVVB2dERUREdWdzg0OENFTjQ5ZmlkU21Ib3BucmhoYTVPdzR3MVdRRWN1amhTbE95eDNLVQ?oc=5"
         }
       ]
     },
@@ -175,6 +175,16 @@
       "confidence": "high",
       "news": [
         {
+          "date": "2026-12-15",
+          "title": "엘리멘타 실버 팰리스, 애플 매출 국내 2위·대만 3위·일본 4위 - 뉴스투온",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14dlJyMmpCdUJqbE5PbWIyRXpsRHdnSmRzUk5sY1Q0V2FRTHhDTmtRclZLM0dMbWUtbW1ITDlYMFI0aXVtLXpOaTdOek13ZHhiaXFNd20xRkFGOEhsYzZ6MkVXbmhoQW1LQlk3dw?oc=5"
+        },
+        {
+          "date": "2026-12-15",
+          "title": "실버 팰리스, 출시 초기 PS 스토어 평점 4.8점 호평 - 게임메카",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuRkNwOU9MRU9QX1VvVjZWeGYwZ0VjZmgzdWtCb01yY0xfTjdrTlpRZ0hhUDVPX0dqc0ZqQ242LUJ6NmdSVDgxS3h5QWJPd2ZndUxCWUJyZ3HSAVtBVV95cUxNYjdFNFZBS2N3MEY5a0EyT1BFME9iT0ZJLUlVbEcxRFdVajJXRms0Nm45UkY0NFB5NUwtU0x1cmxoODljUUtYRzhTSVd0RUJDYnlTdlZxZzl1UVY4?oc=5"
+        },
+        {
           "date": "2026-12-14",
           "title": "엘리멘타 ‘실버 팰리스’, 글로벌 정식 출시…사전예약자 3500만명 돌파 - 지디넷코리아",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iZF8ycExqaEEzTkhEakFCS3hnZE9LcEJNaXpaRDhEQW9NU3AtdjNnb0M4RUJaVUtTUl9GR002aExiUEdyVXBBY2UxOWszSUNqRVJrbDln?oc=5"
@@ -238,16 +248,6 @@
           "date": "2026-12-14",
           "title": "뽑기 146번 쥐고 시작...'실버 팰리스' 오늘 출시 - 게임와이",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vLXMtVFVnazZPR1ZsYzhtV093ZHZaNThpY1JueFNoamdLendzWUFNbkF1QzBwcjJLSTZBX2F6Uld3WWd2ZHQtUDNVUmVFd3loNHRPSHNHcEN6SlFkSHVqby1Ec1Nibk5waHRn0gFrQVVfeXFMT28tcy1UVWdrNk9HVmxjOG1XT3dkdlo1OGljUm54U2hqZ0t6d3NZQU1uQXVDMHByMktJNkFfYXpSV3dZZ3ZkdC1QM1VSZUV3eWg0dE9Ic0dwQ3pKUWRIdWpvLURzU2JuTnBodGc?oc=5"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "3,500만 명이 기다린 은빛 미스터리 '실버 팰리스' 출시 - 게임메카",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jby1nUThXSFVKbHdYUG5JbUFIZE1lZ0dscm1XbXpoOS1hQ016ckdsZUVhRzBscjdqTVhlQjhFci1ZYWJBRUQ0VklyZnMwVVlRQjFqdzVReXnSAVtBVV95cUxPb0J1NHlMcFFaZ0k3Z2ozY3ZoZHpoVWRlVXQxR2ZmamVyMnphY1N2TU1jeUwtS0FkbG80TFFxc1lOaFJWM0hJc0laZWhwYkdqdTAxZnlZU3VST1Vr?oc=5"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "엘리멘타 실버 팰리스, 12월 15일부터 PC방 테마매장 운영 - 뉴스투온",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yY0V3ZjJSY2Y0NkN3b0ZvMTk0TmVYeTM1QjJ1NHBidk1TZTljLVpGajRNTG81RFlPWWtjTjJ4a0ZFbjVpNXZ2WnYzX3VPUlUxUXJvbGp2NkNfaFFaOWhuTUlXM21obGxIUXhDcA?oc=5"
         }
       ]
     },
