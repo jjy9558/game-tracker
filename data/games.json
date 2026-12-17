@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "games": [
     {
       "id": "azur-promilia",
@@ -19,6 +19,21 @@
       "releaseNote": "한국·일본·대만·중국 출시. 영어판은 2027년 여름 오픈 베타 예정",
       "confidence": "high",
       "news": [
+        {
+          "date": "2026-12-17",
+          "title": "[이기자의 게임픽] 서브컬처 게임, 신작 3종 반응은…'아주르 프로밀리아' 주목 - 지디넷코리아",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hTzJ2OU8tWVlMUS05MlEycDNteGprYmVtVk1xWkI4MmZjT2NIams0RVdsa1EzOC1nYkZOeGxtcmxMVE5GY2hwdnFCd3VRODdfYWo1QTNn?oc=5"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "‘아주르 프로밀리아’ 첫 대형 패치노트 총정리 - 게임플",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXMTNvMUtxVS1UVWRHa0tsejZQQnd4dDZFeU9oYXhsU0E1UlFEVDA1U1k1MlRrX0EzTTF0ZmE1Z1NPWG5RTTlROEYxWkpXdUUxSGo5TzRLWTYyNlg3LUc0bC1vOGVZTG9ZUXNVaQ?oc=5"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "요즘 서브컬처 게임 신작 반응은?…'아주르 프로밀리아' 등 연말 인기작 3종 - 지디넷코리아",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLRGZscW5VTGxVeGJHdlEtX2FWcllZaDVEdG12NXlwMGxjc3F2OE1rNW1YWXFVTDVRV2I1Q05JdEE1NnJTUGFocWpzOUpYRm0zQldUMWpn?oc=5"
+        },
         {
           "date": "2026-12-16",
           "title": "미소녀와 같이 싸우고 생활…넥슨, ‘아주르 프로밀리아’ 체험 후기 - 라이센스뉴스",
@@ -78,21 +93,6 @@
           "date": "2026-12-13",
           "title": "[넥슨] '빈딕투스: 디파잉 페이트' PC·콘솔 공개 테스트…'낙원' 내년 3월 글로벌 베타테스트…'아주르 프로밀리아' 짱오락실 8개 매장과 협업…'퍼스트 디센던트' 3대3 경쟁 콘텐츠 '콜로세움-A' 추가 - 웹이코노미",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQdzhRUTZoVFhOdXFJME1SMi01Yko5OHV3dGVvTmRhdk85NXhlWF92TUk4SVVQMEh6UWI0WVA3TjYxX2dHTzFiMm4tRGZJZFd3bVRvUGczeEt0YjRBb0hfMFVBWFhIeTlpcEw2MWJOclp3QQ?oc=5"
-        },
-        {
-          "date": "2026-12-13",
-          "title": "[업뎃 브리프] 웹젠 ‘R2’, 리부트 서버 초기화 앞두고 캐릭터명 선점 진행 外 - 워크투데이",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kRkF0Zmk3LXRRTC16aHU3bklxRGJHUEVTS3hCSkctR1A1NWJDRUtfVE9Fc1lpTDFqTDJYMWZFbUtqWUV5Q09HVU9rOTB4ektrNUFsd3pUZERvLWZxSnRjMzh6WTdUZlZVUGE4Mg?oc=5"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "넥슨 '아주르 프로밀리아', 짱오락실과 협업…한정 경품 출시 - 뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6TnBSLTktT1RHUXhlSDAtZGtmek9YSy0xSG5XRjJyVUxUUXNrMzAtdXFBRFI4TDVkMHNWZ3hrdmZ0eDQ0NWFNOUtqZ081WkVYcGZQWHZzMEdxRl9l?oc=5"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "넥슨 ‘아주르 프로밀리아’, 짱오락실 8곳서 컬래버…키보 인형 경품 - 뉴스퀘스트",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01TnF6R3I2bmgycWdMc0FGZUZ3Qm5kU2pFRVliQ2N0ZlNVaHUzaHdMcFVxQ2k0RnRwRHUwM25aWmE1eU1vMTl1ZFBucTFVZ21GOHlpNGpIVnVxVDFyZnlGTms0QnNIeDdlcDF3LVpIbw?oc=5"
         }
       ]
     },
@@ -195,6 +195,11 @@
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XTk9rNjNPTTIxcTczd1cyVUx6Wi1PdnNONmtkeXR4cG44dzRIZjFwZWJFdHAzQ2lEQnNEMmljRlVPa1gwXzVLR3o1ZVh2US1iRU54QWJpU2lCLWRmTENvY0JVakZnMGfSAWtBVV95cUxQanhVY1duYVUyX2hoUGx2dm41MkNmY1AwR0RycVp0S1dTdG83anlZeFJ1UXNQaHRtWWhkcS05b19aaU5xeGd0dGVqSFdaRzBKOHE3bFBvNFliMWhTbkIwSUF6elI1SXV6cmY2WQ?oc=5"
         },
         {
+          "date": "2026-12-16",
+          "title": "출시 이틀 만에 양대 마켓 11위...'실버 팰리스' 매출 상위권 진입 - 게임와이",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52dGF5Z1duODVPek9YQ0NvQ1o4TDIzRExzbElfa3k1Zkdfa2RhNXlVX2Q5bDE3UmZqUHVDcTAyd2pWb191TDJmTXdOaG80b29fckhfMUV5N1VlUDJRVGdZa0lSRnctTkXSAWtBVV95cUxNU09tNk5UTjRGRDFoVXlLNWhMWWVwOWxMUHZCem1hbUZON2c2aDRvTkdQeHV6OUZ3YlRQLWVGVk9xcURYVlVEMzZRcUp6VTNaQmExTEdrYmpIeDQ4MUFnMEVSY0pIQWhPWHI2dw?oc=5"
+        },
+        {
           "date": "2026-12-15",
           "title": "엘리멘타 실버 팰리스, 애플 매출 국내 2위·대만 3위·일본 4위 - 뉴스투온",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14dlJyMmpCdUJqbE5PbWIyRXpsRHdnSmRzUk5sY1Q0V2FRTHhDTmtRclZLM0dMbWUtbW1ITDlYMFI0aXVtLXpOaTdOek13ZHhiaXFNd20xRkFGOEhsYzZ6MkVXbmhoQW1LQlk3dw?oc=5"
@@ -243,11 +248,6 @@
           "date": "2026-12-14",
           "title": "3500만 기대, 실제 이용자로..엘리멘타 ‘실버 팰리스’ 글로벌 출시 - 한국정경신문",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RYUJ1LTJzVVA1N3hwQnRDQ0xpTTBEOUJ6Rmd6eEUzZ3ZwM0k4YkRjYXlGeDd4aE5lckxmUHgwOXpyUUZGdkFtOUJ4RjRVdW83bnc?oc=5"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "엘리멘타, 실버 팰리스 글로벌 정식 출시 - 베타뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tbVlndkg5V28yVEdTQ3RJamFuckJuRnBsVHgzOHRLQ3duNUdiZ0dYOTk4d1g0Q0dqeDR2Y2trd21HYUM2LXNxYzlCdVlsamlnWXpzRjNIWTNDZU84cVQwcUlmRGM?oc=5"
         }
       ]
     },
