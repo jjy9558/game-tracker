@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "games": [
     {
       "id": "azur-promilia",
@@ -19,6 +19,11 @@
       "releaseNote": "한국·일본·대만·중국 출시. 영어판은 2027년 여름 오픈 베타 예정",
       "confidence": "high",
       "news": [
+        {
+          "date": "2026-12-19",
+          "title": "[PC방] 12월 4주, '아주르 프로밀리아' 신규 캐릭터 '치요' 만나자…넥슨 외 3가지 게임 - 신아일보",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOajlJT0pncmp4TmdodXY1QVVZSUpOeFB1OXk1a2dPOHRDYmdKTmtXOEc1OEF0UG5NRnN5OUN3bDRKWXdBT0hVcEM0STU3UEZGN1JQU2VxeDJyWUFiWnNFMjJKbU13Wm9HNXVNSklGaXo?oc=5"
+        },
         {
           "date": "2026-12-18",
           "title": "넥슨 ‘아주르 프로밀리아’, 신규 5성 캐릭터 ‘미나모토 치요’ 추가 - www.ppss.kr",
@@ -88,11 +93,6 @@
           "date": "2026-12-17",
           "title": "유튜브 구독 인증하면 무료 지급! 넥슨 ‘아주르 프로밀리아’ 카카오톡 이모티콘 출시 - www.duckhub.co.kr",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFNnNlXzZpZVBPY1VkYTlWLVFGMUwyaXdsVmZXUk9XNnBvalhLeElwUEpwVHI0NnB6YnFOMUJyQkVsbmtkVk1qak1OdHdiNUprVGhadUE2SnIycDBURTFyN1c3VW5NOE5uN1E?oc=5"
-        },
-        {
-          "date": "2026-12-17",
-          "title": "넥슨 ‘아주르 프로밀리아’, 신규 5성 캐릭터 ‘미나모토 치요’ 추가 - 뉴스퀘스트",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GbTVWcF8tS2RSWlNBQkp6Sy1XazluV3dlWmNiaFNMM05MdGRZM3ZHZXJwSVBvR18xT0F1WkZmMWphMUNoaUQtMk54TjF6NUxWU2VpTGtrODB2ZGg2UXY0ajE0azdCS1haYlVfVlpUdw?oc=5"
         }
       ]
     },
@@ -175,6 +175,26 @@
       "confidence": "high",
       "news": [
         {
+          "date": "2026-12-20",
+          "title": "엘리멘타 '실버 팰리스' 탐정들의 목소리에 응답, 개선 방향 공개 - 게임뷰",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95QU01LWxqT2JiQlZRMFM4aXVIU25lYmN1MHdPYW1kRlVrU3RHaHY5R2JCMzN1YjVnVEpEal9fS0hvbl9EbVZYLUpocDFkc0ZlanNER29IeVNxY2hWLTNvWThVV1RvWU43akE?oc=5"
+        },
+        {
+          "date": "2026-12-19",
+          "title": "엘리멘타 실버 팰리스, BM·전투·최적화 개선 예고 - 뉴스투온",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXaVViMkItcDgxVFNoRzdoS0pJRC1KQTJsbUxDNHFmRmtGVGoweER2bXd4NzNtZS1SLUU2MVVFR0hoaXZxeXNFWW5NTEVQYTFMTWZiTzdRTjR1aWJaakFTTno0M1MyRmtENTVVcQ?oc=5"
+        },
+        {
+          "date": "2026-12-19",
+          "title": "[실버 팰리스] “일 잘하네” 5성 선택권 쏘고 개선 나섰다 - 게임톡",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05WDZ1UkU4S0dFN3NfM3pVZEZJVzk0d1owU3BlemM1NHo0UHN2cjhpZXNzM0g2eUZrck9JeFFWMWs4bFlkYjRpYVdzU3Z3b0ZlcDlTcEY4MW51c0paSjI1Q21XVnQ3SXhlalZLdg?oc=5"
+        },
+        {
+          "date": "2026-12-19",
+          "title": "5성 캐릭터·동기 선택권에 모집권 30개까지! 엘리멘타 '실버 팰리스', 출시 후 첫 스튜디오 편지 공개 - 디시인사이드",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE14Z3RvWHRteUcxZnlCM1JqUnptZDlVVENyNmcyQzdYSm1DRXo4S1JpWm9XM2RDY0Z0enJ1d0VaRV9hT0pMVEV6ai1EY0QzNjg1MnVvLWlNUQ?oc=5"
+        },
+        {
           "date": "2026-12-18",
           "title": "콘솔급 완성도 갖춘 엘리멘타 ‘실버 팰리스’...추리·오픈월드 요소 아쉬워 - 파이낸셜투데이",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rSzhKaDBVeFBGd0J0VGNmc2tPZTU0NUxKNFduRzFvTDdoeThxLTJ3QXRVbGstNm0xR0VaNlR6UW5BX0xtUG9RS1k2TGJHaXBzX0xyQVZPRTJFWHg0VllxOGx1TmpwRUljNHfSAW5BVV95cUxQTlZhUHVSZnpLOHRLaUJ2QlBlcTQwYlNFM0p5LWVKRUtkMFVDVmlYd2kwRWtaUDRkMmhaaFBheGdleUVHVkRnN04zSEFLNVRXT2YybzlZZTVXVUVSUk1BMGxITkdCNzdyREZMUlItZw?oc=5"
@@ -228,26 +248,6 @@
           "date": "2026-12-15",
           "title": "엘리멘타 실버 팰리스, 애플 매출 국내 2위·대만 3위·일본 4위 - 뉴스투온",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14dlJyMmpCdUJqbE5PbWIyRXpsRHdnSmRzUk5sY1Q0V2FRTHhDTmtRclZLM0dMbWUtbW1ITDlYMFI0aXVtLXpOaTdOek13ZHhiaXFNd20xRkFGOEhsYzZ6MkVXbmhoQW1LQlk3dw?oc=5"
-        },
-        {
-          "date": "2026-12-15",
-          "title": "실버 팰리스, 출시 초기 PS 스토어 평점 4.8점 호평 - 게임메카",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuRkNwOU9MRU9QX1VvVjZWeGYwZ0VjZmgzdWtCb01yY0xfTjdrTlpRZ0hhUDVPX0dqc0ZqQ242LUJ6NmdSVDgxS3h5QWJPd2ZndUxCWUJyZ3HSAVtBVV95cUxNYjdFNFZBS2N3MEY5a0EyT1BFME9iT0ZJLUlVbEcxRFdVajJXRms0Nm45UkY0NFB5NUwtU0x1cmxoODljUUtYRzhTSVd0RUJDYnlTdlZxZzl1UVY4?oc=5"
-        },
-        {
-          "date": "2026-12-15",
-          "title": "[이주의 게임] 실버팰리스, 추리 어드벤처 액션RPG 14일 정식출시 - 게임인사이트",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KTkk5VFJPT0FNZ3hZN2pCN3VIb3M4Yk1MakZiZjZweWlPZFJ5bU5nYy0yRnZfb3BIbHRaTWh2Sk1wWk9qbFNfelEyLXhiTW9wbXFLNUJiQUljbHZBU3F4TUlKMVJzcVZDWkJfN2dadU3SAXRBVV95cUxQSkNKTXdKR1JRZUhJSDROcTVFb1l3VlBUak9mSHpfbHV2Xy05WGFwSGdtejZYZzhqUWk0N0ZQWWZ1QVNZZEFkQVl3aGpWN2VBREtYNzR3N1g2UnljdVhMQVA5WVNBUVZVWGx4dTk5Y2lkRm1SNw?oc=5"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "엘리멘타 ‘실버 팰리스’, 글로벌 정식 출시…사전예약자 3500만명 돌파 - 지디넷코리아",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iZF8ycExqaEEzTkhEakFCS3hnZE9LcEJNaXpaRDhEQW9NU3AtdjNnb0M4RUJaVUtTUl9GR002aExiUEdyVXBBY2UxOWszSUNqRVJrbDln?oc=5"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "동화 세계에서 사건을 추적하다, 엘리멘타 '실버 팰리스'가 그리는 탐정 RPG - 게임뷰",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Nazh0MG5ET19nVVFrX3dHM1Y1Yjd1S0Q5WVV6ZDhON2cwUWZESVRoeU40QVdfUHpsOGFyajBha09EVUh5bFVNN2xsbF9vNWxmYno4QXZ3WjhpWDBCQTVFWHUxNm1mMGlfUWc?oc=5"
         }
       ]
     },
