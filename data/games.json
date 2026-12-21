@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "games": [
     {
       "id": "azur-promilia",
@@ -19,6 +19,16 @@
       "releaseNote": "한국·일본·대만·중국 출시. 영어판은 2027년 여름 오픈 베타 예정",
       "confidence": "high",
       "news": [
+        {
+          "date": "2026-12-21",
+          "title": "넥슨뮤지엄, 연말 맞아 ‘크리스마스 N 넥슨뮤지엄’ 이벤트 연다 - 넥슨 뉴스룸",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xMFRxNEk5bFFpck80OTh6Y0ZvWVpyLW9tUlVibXdHTExKVDJZV25ONXhzaUFRSmZUMFo0U2ktekdGMlkzbGpPWFVPXy0tcUxGSV9tc1l4b1VkNThNc0Jv?oc=5"
+        },
+        {
+          "date": "2026-12-20",
+          "title": "[2026게임결산] 직접 쓴 124개 리뷰로 엄선한 글로벌e '올해의 게임' - 글로벌E",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DdGNxZGd4ZGtrUzVvNTV4WGVwcVkybWZ2R3RMVVJiU0lMSFhtamVzV0RtZ0tOV3NtZ3R4T2hlMnBiZ2Y1NU9VVzl3ZkJDR3lBb25CYjBsc3dTblVIZ1RxTWhoMjFXemRpeXA00gFvQVVfeXFMTUEtTVpjc0lGOEJ2dFpweEp3ZWxSYjlsUC01Wm43STVCV1lDUjRqSzJFMWVRcEo3LVJDbWJNZllLaTcwODQzbUJFTy1oU0ZEc1lGemFlRXZvNE9VVTJ2TXNUemo3Rm5CRHoySHhWZ2Fr?oc=5"
+        },
         {
           "date": "2026-12-19",
           "title": "[PC방] 12월 4주, '아주르 프로밀리아' 신규 캐릭터 '치요' 만나자…넥슨 외 3가지 게임 - 신아일보",
@@ -83,16 +93,6 @@
           "date": "2026-12-17",
           "title": "아주르 프로밀리아, 5성 '미나모토 치요' 추가…특별 픽업 1월 5일까지 - 창업일보",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DWGRHWnVvT3Bkbkh2Z2x5TXZpdVdmQUh5REpjM2wxdEVsVHlhYk1rd3R0SUtFb2U2TFFBcTJQN1ZoXzNfdEVxTFkyZUs5by1EV003UjBISGNpdGIwNmxKN0FzTGk4bVhz?oc=5"
-        },
-        {
-          "date": "2026-12-17",
-          "title": "떠돌이 무사 소녀, 아주르 프로밀리아 '미나모토 치요' 합류 - 게임메카",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GR1BlcG9Vc3doa0FMZ3hWcDRycFpyazRZQmVPQkVvZHVwR21lZ3F0c041R2RqanJuTEIwTVVQc0drblBRRWc4OXRKbmxPSUtQalJKLU0taFPSAVtBVV95cUxPR3NTZjJOeFQwSWtxbFlsaXhsMUwwUnVoWGNrR0RSVE9ISHZLUm5xU2xWTjZtR2pOT3piYU9Rdzhmb3lyUVlkcHY0c0lNQXI1emYyeGRsdUluLTdz?oc=5"
-        },
-        {
-          "date": "2026-12-17",
-          "title": "유튜브 구독 인증하면 무료 지급! 넥슨 ‘아주르 프로밀리아’ 카카오톡 이모티콘 출시 - www.duckhub.co.kr",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFNnNlXzZpZVBPY1VkYTlWLVFGMUwyaXdsVmZXUk9XNnBvalhLeElwUEpwVHI0NnB6YnFOMUJyQkVsbmtkVk1qak1OdHdiNUprVGhadUE2SnIycDBURTFyN1c3VW5NOE5uN1E?oc=5"
         }
       ]
     },
@@ -175,9 +175,34 @@
       "confidence": "high",
       "news": [
         {
+          "date": "2026-12-21",
+          "title": "[리뷰] 추리로 차별화한 '실버 팰리스'…이야기의 힘 돋보여 - 연합뉴스 한민족센터",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oU09aanZNWmNuakVGeGprS2hVYi1IbXBvNnZTeXhfZDFCblRvZ1lUdnVRdVJzTTJjME4yU3pyNl9Fb1VWNTdyUzVSTzJORnM5TkxmU2dnNzU2Tl90MjR6T283SWVMVWp6WTBzbm9Oc1cyb2lM?oc=5"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "엘리멘타, '실버 팰리스' 당신은 실바니아의 삶을 만끽하는가? - 게임뷰",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5SW1PWlFadkppSWNIU1VsdzcwOGZicHBBcnMtNkxPakpxaDJ1Uk1kaXpfX2E2ZFpnbkdtb2ltZnphRDBhNlp6cW5IckNOVXpkeVg5RkZKSmxIbHp0cTlIUzY2Ulg4NTZMaGc?oc=5"
+        },
+        {
           "date": "2026-12-20",
           "title": "엘리멘타 '실버 팰리스' 탐정들의 목소리에 응답, 개선 방향 공개 - 게임뷰",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95QU01LWxqT2JiQlZRMFM4aXVIU25lYmN1MHdPYW1kRlVrU3RHaHY5R2JCMzN1YjVnVEpEal9fS0hvbl9EbVZYLUpocDFkc0ZlanNER29IeVNxY2hWLTNvWThVV1RvWU43akE?oc=5"
+        },
+        {
+          "date": "2026-12-20",
+          "title": "한국이 일본 제쳤다...'실버 팰리스' 합산 매출 2위 - 게임와이",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GaVRpaDdBRElobk5KTkxfaWNuajhCQTUzV3g1OHZyZWZLMkdnOG5BdW9hZFdUekF2Y3NVLXB5QjU4VDdwMXpRbkphY3B5Yk9TYzh6N3FwSVRYcWFvU1VEWjFEenZubEXSAWtBVV95cUxPOE1UbnQyYzk4YTY1b2RManFTdzA5amZQeXJoZWRKa2hYS3ZyX2NncnpPamtJUGFwWGZaRnhtbFpuVWpvYnVFUnFzVDlSY01lXzhuTEZmbjRZY2ZmUHdITkVZbEgtRnlvWElxZw?oc=5"
+        },
+        {
+          "date": "2026-12-20",
+          "title": "글로벌 매출 70% 이상이 PC인데… 엘리멘타 '실버 팰리스', 첫 주말 국내 구글 매출 2위 - 디시인사이드",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE50ZENzaGVQTGJtLVRsTDNjRkZfS0RDNERpZVVuM3YzNWVtMmwzRHVWSU1OQ1NSSkIzTmRYbXBMWXM1Slp1U1ZSTl9CdlJndjI5QXlZWDd2NA?oc=5"
+        },
+        {
+          "date": "2026-12-20",
+          "title": "실버니아가 현실에 찾아왔던 사흘간의 추억…엘리멘타 '실버 팰리스', AGF 2026 하이라이트 영상 공개 - 디시인사이드",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YSWNrLUM0WXRKcUFYTXdUSGhocjA5UVBMZjJwaEEtcTh3LV9aSmotVzUySmlzc1NQODh5d0lMdFlSbzZubnMzcS0yb1ZOV01MYmxaa2NhNA?oc=5"
         },
         {
           "date": "2026-12-19",
@@ -223,31 +248,6 @@
           "date": "2026-12-16",
           "title": "엘리멘타 '실버 팰리스', 출시 초반 순항…독특한 세계관·스토리 호평 - 데일리게임",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52MHhadnNzRi1Qd3lTRzlmX3JRWHY4UEUwdHZ0WUh0Q1gwMVBpWXVGajQ4Q2NGWmZ0SWNPa1oyU1ZpdS1abWQ3VHBNMzB5NVdsRTE0Y3lBQXVBRGJlc24xOUctM0tKT2ZBUTAtS2JrWkJrUllZOFpydHlESQ?oc=5"
-        },
-        {
-          "date": "2026-12-16",
-          "title": "엘리멘타 실버 팰리스, 불법 외부 프로그램 사용 계정 81개 제재 - 뉴스투온",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90QXJkNlczRUJzRk5YeFBJOHpid1A4Q2ZfVlFwd0hUcGdsRHMzUjdXNk5wSjNySlhvcWxOQTgzZ1o2UWxMZE9LUEZjRVJwY3lwR3ptdHpqZnRnLXZoQ3VpQ1hCRTNJaVdrTk5NNQ?oc=5"
-        },
-        {
-          "date": "2026-12-16",
-          "title": "[공략] 리딤코드 어디 넣나?...'실버 팰리스' 쾌속 성장 꿀팁 10 - 게임와이",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WUUhPR3pfZ3ZWck1KM1liM3Z1ekFHSk1WNXRYckRaTkR3R1pQZmNqcERaZTRtUEhNdl9id19mand4bl9HSnN4djdqOWI0bWdSZk1fVHNFeDZoNXo0dE5WV3NIRktjSjDSAWtBVV95cUxPMnJ0WUxnaFN1SXNuWlVJY2R2X2VNc0MtV0ZsVVZYTnA0TzJEVVNxN29aTmVSTzhMY3dobWFRR3BxSG1Ja0kxSkc3X3cyek4tc21rck85U1FOYlgwalBwSFBzcEdIWkxpdXp0VQ?oc=5"
-        },
-        {
-          "date": "2026-12-16",
-          "title": "[공략] '실버 팰리스' 의문의 사건 개막 보상...29일 지나면 소멸 - 게임와이",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XTk9rNjNPTTIxcTczd1cyVUx6Wi1PdnNONmtkeXR4cG44dzRIZjFwZWJFdHAzQ2lEQnNEMmljRlVPa1gwXzVLR3o1ZVh2US1iRU54QWJpU2lCLWRmTENvY0JVakZnMGfSAWtBVV95cUxQanhVY1duYVUyX2hoUGx2dm41MkNmY1AwR0RycVp0S1dTdG83anlZeFJ1UXNQaHRtWWhkcS05b19aaU5xeGd0dGVqSFdaRzBKOHE3bFBvNFliMWhTbkIwSUF6elI1SXV6cmY2WQ?oc=5"
-        },
-        {
-          "date": "2026-12-16",
-          "title": "출시 이틀 만에 양대 마켓 11위...'실버 팰리스' 매출 상위권 진입 - 게임와이",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52dGF5Z1duODVPek9YQ0NvQ1o4TDIzRExzbElfa3k1Zkdfa2RhNXlVX2Q5bDE3UmZqUHVDcTAyd2pWb191TDJmTXdOaG80b29fckhfMUV5N1VlUDJRVGdZa0lSRnctTkXSAWtBVV95cUxNU09tNk5UTjRGRDFoVXlLNWhMWWVwOWxMUHZCem1hbUZON2c2aDRvTkdQeHV6OUZ3YlRQLWVGVk9xcURYVlVEMzZRcUp6VTNaQmExTEdrYmpIeDQ4MUFnMEVSY0pIQWhPWHI2dw?oc=5"
-        },
-        {
-          "date": "2026-12-15",
-          "title": "엘리멘타 실버 팰리스, 애플 매출 국내 2위·대만 3위·일본 4위 - 뉴스투온",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14dlJyMmpCdUJqbE5PbWIyRXpsRHdnSmRzUk5sY1Q0V2FRTHhDTmtRclZLM0dMbWUtbW1ITDlYMFI0aXVtLXpOaTdOek13ZHhiaXFNd20xRkFGOEhsYzZ6MkVXbmhoQW1LQlk3dw?oc=5"
         }
       ]
     },
@@ -304,6 +304,11 @@
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlMnBwOUpjWDZpcWluSzd3bVJKaTBvcG9pRXZvd2kybE5mUWJBdWNJd1FzU2pFWkRKeV9lZTBvOXV3dTJYX2dHdUtXbUhjendjWnkzSmZoeGRxWVZDWFE?oc=5"
         },
         {
+          "date": "2026-11-29",
+          "title": "넥슨 뉴스룸 - 넥슨 뉴스룸",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zS0dlWVAxQVFqR0lvZGpfMHBpanNXTDd5QTQ5M0NlYkppbzBxUXE5Vjc1OHdoQXppaWdUS1hOY19rMDR3bDk2UlEyVHhYcmFJQUJZdG0zV2MxUDJ6M044?oc=5"
+        },
+        {
           "date": "2026-11-27",
           "title": "첫 한국어 시연! 파레이돌리아, AGF 2026서 무엇을 즐길 수 있나? - 인벤",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zNnd4enBfN2gxc01JNUppd3p0UlJyUGtfRDJIQ20tc3VQWE5pc1k3SVBVVGlBMDN6Y3BxdlJONnVpcmlVZzVWNkVLdmphQXRTX3d0bVg3WkQtZ1JPUFljQw?oc=5"
@@ -337,11 +342,6 @@
           "date": "2026-11-11",
           "title": "[요즘 넥슨게임즈] 블루아카 5주년→ 파레이돌리아 시연 바통 - 게임와이",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NWUttTDhOdlVZZ0xlUjFxLVNpeWhhMEtpLXdqYXBPRDlHZFJJVF9EaUxRa1VHamZST3FfaHdVb3I5V2R0N3VPLWlJaTNNeEtoV3IxUGU2VUp4RmhfNzlWR3BMc2NNQdIBakFVX3lxTE9MZFhlTVlvX256bUhkUFRSVno4cVBHbkdUQlZUM3BqVTdCOEtGTGRHUjdXRE5mdnkxb1ZXWThMRGVlTkVRd2pURE8wWHN6amFMN04tc2RhTnkyYWNYNERrUG5VaEloV0NGQmc?oc=5"
-        },
-        {
-          "date": "2026-11-03",
-          "title": "서브컬처 판 키우는 넥슨…팬덤 늘릴까, 나눠 먹을까 - 블로그",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhaTZReWtxRnZ4R2NJTzBaTEpHdHlrQzlSdDl1X1dGb0tHanRBWVdSUVJpSWdiNTBiTUdJVi00YlNobkw5Q3NFWnlmckpGdWRyb3ZXLUJFVnBCR3oyREFlMS0waWJwaG12dV9GWWZFQXBYMmQtbERxOVB1QnlyU3M?oc=5"
         }
       ]
     }
