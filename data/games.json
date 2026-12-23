@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "games": [
     {
       "id": "azur-promilia",
@@ -19,6 +19,16 @@
       "releaseNote": "한국·일본·대만·중국 출시. 영어판은 2027년 여름 오픈 베타 예정",
       "confidence": "high",
       "news": [
+        {
+          "date": "2026-12-22",
+          "title": "내 딜러 조합은? 아주르 프로밀리아 핵심 6종 파티 총정리 - 게임플",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00RENLOXg4UFBSVlpkNlo0S0RuY05fSjJBcXlSUFlXSDc5SjdmNjFIUHFJV2xTSzl4SHFMeHlzWFAyUE4yNThxdGpicE5ISjkybE5zODBoWHBfckZEbHdLaFlzaHdkNDZ6U3hIRw?oc=5"
+        },
+        {
+          "date": "2026-12-22",
+          "title": "넥슨 ‘아주르 프로밀리아’ 장비 가이드, 강화부터 치요·도산소옥 추천까지 - 게임뷰",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BcFNmX2NwbEhSVUhFRXhkQ1lTeXJiUzdMSUJKZnBBNXNUbjQtWEgyWTFXVlZXTjNxcGpKSmtNVlJJZ1d1Z3JIeElCQks1bHl6X3dBcXdaODg4TDFkUUc0Zzk3SjFnTnRVQWc?oc=5"
+        },
         {
           "date": "2026-12-21",
           "title": "넥슨뮤지엄, 연말 맞아 ‘크리스마스 N 넥슨뮤지엄’ 이벤트 연다 - 넥슨 뉴스룸",
@@ -83,16 +93,6 @@
           "date": "2026-12-18",
           "title": "넥슨 '히간', 연말 승부수는 '납치된 아이돌'…집안 경쟁작에 '맞불' - 뉴스프리존",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpd3FhN0lGLWVCdXUtRVZXNXVTR29EV2pSamhKcTR3ZlRBam5LYTBuci1sR3lzZlVrellVRjRCX2tqTkFkRU01TnlqdTFHTWpGV09YNVBWdjc4ejR2TjI0N0NjRVNyVl9vS1JaV01oeEJyUVXSAXdBVV95cUxPb1pFMGZmUno1ZUVSbEM5bDBtXzhWSTZGWkxJRTFUaWRKLWRyRVZrME84Zkd2enUxMjJtS3VCNkJqNHN0YXdaZGFHSmhQSDBRZnRnUVh4MU5xdmFaYnhwMnN2YnRfZzFFMGx3TnRiQjl6QjFIOWk4dw?oc=5"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "교복과 일본도는 궁합 최고! '아주르 프로밀리아' 미나모토 치요 퍼펙트 가이드 - www.duckhub.co.kr",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpb21QQ2E5WEx6WFMzazZCMmt1YVJTdy1UOFhRMVJ1djJ0cUN3NTFLYkFXN3lFdnlIbGxtTGpKbmpJMmtnQ1NqY2c1VzN6dERxR05ycDc2U256U2llYlNXVFZkSngzZkZzUXc?oc=5"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "넥슨 ‘아주르 프로밀리아’, 신규 5성 캐릭터 ‘미나모토 치요’ 업데이트 - CNB뉴스",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjOXVvaWxPVkMteVFOSnFBR3c4d3JwdVhrUEo4bzVpRTJhQWJsMHREWXByX09WYmtOU2w0MGRlak94Tmo2OGh5QWlBRG5BV0JYemo1VTE5WkVoNzh1M0V5Z2Z6b05ZTWVjUHBv?oc=5"
         }
       ]
     },
@@ -113,6 +113,11 @@
       "releaseNote": "글로벌 출시일. 단일 커뮤니티 글 근거라 공식 확인 필요",
       "confidence": "low",
       "news": [
+        {
+          "date": "2026-12-23",
+          "title": "넷이즈 게임 3종 서비스 종료...'무한대' 집중 위해? - 갤러리",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FNnZiZENNaThaU2RYb25WMEM5T2JtWjBwODhoUUd5bm5hSXhnLWtMWTNVTktzX3J2UVJoYk9sZFkzYzhJckxqNWk5czhuV2FudnVkOW53WVVUR0lZWGo4WHVvM041VC1naE9uMlV1VQ?oc=5"
+        },
         {
           "date": "2026-12-08",
           "title": "무한대ANANTA, 8분 신규 트레일러 공개...플레이스테이션5 사전 예약 진행 - 인벤",
@@ -175,6 +180,36 @@
       "confidence": "high",
       "news": [
         {
+          "date": "2026-12-23",
+          "title": "성능 쌀먹팟 가능! 엘리멘타 '실버 팰리스' 탐정 가이드 - www.duckhub.co.kr",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWUmpsbDBHZDBzTXF3ZzVkVDVocDlQdzJ6bC1sOUtsN2Vsa2tGZVhib3QwbHRNTWI0SkhnTkVjaXkzUUxtTWJjTG9yWktkT3FsbFcwZ0dvNHhJZnhUenVLSk9GSWFJTzlhdEE?oc=5"
+        },
+        {
+          "date": "2026-12-22",
+          "title": "출시 나흘 만에 구글 매출 3위...'실버 팰리스' 질주 - 게임와이",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zZml6WklIN1pHbmdkeVFvTFFrNjA0SkRwRzhqY0Yyck9JelFpSnF4ZWJkdExrSmM1dU50X0V0MWVXSmNyNk9RYXhaS05PM1R2QmJMZkhsZHIyNmEzUEM3bGlkdkpWTE3SAWtBVV95cUxQYnBFN1ZzdUlXR1dWV1BnQVA3MmY3WS1CNFRKamNDdWZRNmh2NWlkeHU2SmNhSzFSbWVMODVYbHRnREduTlJvblluRG5zTXZrQ2RFTTJBUG51empBUTZxLWFPa3Z5bGZ1cFB0Yw?oc=5"
+        },
+        {
+          "date": "2026-12-22",
+          "title": "다시 만난 그날의 애슐리… 엘리멘타 '실버 팰리스', '신임 조수' 의상 소개 - www.duckhub.co.kr",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VSnpJN2RlS0RNcEFTc0ZYRnhvZWZmNURzTkhpSFZvTWFXd1laN1lHUHJnSXRXNDdqUWpxSzVlcmRXZ0tIM1Y0XzEzR3VfT3hmRWRjVGdqR0dVNjVVdUd6UGZJblNOeEp5SkE?oc=5"
+        },
+        {
+          "date": "2026-12-22",
+          "title": "글로벌 매출 70% 이상이 PC인데… 엘리멘타 '실버 팰리스', 첫 주말 국내 구글 매출 2위 - www.duckhub.co.kr",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzUzZPQXBlOEFVMG51ZEpZVUsyT1M5a2hYQWxhU21XZFJTWWpmWTlLY3R4bTdzMHlRZS10Sm9GeEZWd2pPQ0lhaEFTTUFSdHlZX1VTMVNqUmlVSHN1YnduMEszRlE3YVFhMXc?oc=5"
+        },
+        {
+          "date": "2026-12-22",
+          "title": "두 특별 점원의 정체는? 엘리멘타 '실버 팰리스', 공식 굿즈 스토어 오픈 예고 - www.duckhub.co.kr",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41WmxyTzFIWklNVDQyS1ZLVFIyQlNNRmhaS25FZ0FGVnQyYjRKX1pxb2tKazMyWUNVcF9ENFh1Q3ppWUhIQml3NmdDMmNkV1NEOTZ0alEtUk1GMkFZZms4ZjVXWlFESEU3MkE?oc=5"
+        },
+        {
+          "date": "2026-12-22",
+          "title": "실버니아가 현실에 찾아왔던 사흘간의 추억…엘리멘타 '실버 팰리스', AGF 2026 하이라이트 영상 공개 - www.duckhub.co.kr",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QamhXaUgwXzhjWkFIV0x4NTFZT3Vtakp3Z0NxU19vRmR6SExjWXU0RnlQcS1STU0xcGNZNV9SbmhERUJ0ZVFNRjBCdllXVlNRWGg2OEw0TlRvOHo0b2wwQmV6Mnd1ZzBiTmc?oc=5"
+        },
+        {
           "date": "2026-12-21",
           "title": "[리뷰] 추리로 차별화한 '실버 팰리스'…이야기의 힘 돋보여 - 연합뉴스 한민족센터",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oU09aanZNWmNuakVGeGprS2hVYi1IbXBvNnZTeXhfZDFCblRvZ1lUdnVRdVJzTTJjME4yU3pyNl9Fb1VWNTdyUzVSTzJORnM5TkxmU2dnNzU2Tl90MjR6T283SWVMVWp6WTBzbm9Oc1cyb2lM?oc=5"
@@ -218,36 +253,6 @@
           "date": "2026-12-20",
           "title": "한국이 일본 제쳤다...'실버 팰리스' 합산 매출 2위 - 게임와이",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GaVRpaDdBRElobk5KTkxfaWNuajhCQTUzV3g1OHZyZWZLMkdnOG5BdW9hZFdUekF2Y3NVLXB5QjU4VDdwMXpRbkphY3B5Yk9TYzh6N3FwSVRYcWFvU1VEWjFEenZubEXSAWtBVV95cUxPOE1UbnQyYzk4YTY1b2RManFTdzA5amZQeXJoZWRKa2hYS3ZyX2NncnpPamtJUGFwWGZaRnhtbFpuVWpvYnVFUnFzVDlSY01lXzhuTEZmbjRZY2ZmUHdITkVZbEgtRnlvWElxZw?oc=5"
-        },
-        {
-          "date": "2026-12-20",
-          "title": "글로벌 매출 70% 이상이 PC인데… 엘리멘타 '실버 팰리스', 첫 주말 국내 구글 매출 2위 - 디시인사이드",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE50ZENzaGVQTGJtLVRsTDNjRkZfS0RDNERpZVVuM3YzNWVtMmwzRHVWSU1OQ1NSSkIzTmRYbXBMWXM1Slp1U1ZSTl9CdlJndjI5QXlZWDd2NA?oc=5"
-        },
-        {
-          "date": "2026-12-20",
-          "title": "실버니아가 현실에 찾아왔던 사흘간의 추억…엘리멘타 '실버 팰리스', AGF 2026 하이라이트 영상 공개 - 디시인사이드",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YSWNrLUM0WXRKcUFYTXdUSGhocjA5UVBMZjJwaEEtcTh3LV9aSmotVzUySmlzc1NQODh5d0lMdFlSbzZubnMzcS0yb1ZOV01MYmxaa2NhNA?oc=5"
-        },
-        {
-          "date": "2026-12-19",
-          "title": "엘리멘타 실버 팰리스, BM·전투·최적화 개선 예고 - 뉴스투온",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXaVViMkItcDgxVFNoRzdoS0pJRC1KQTJsbUxDNHFmRmtGVGoweER2bXd4NzNtZS1SLUU2MVVFR0hoaXZxeXNFWW5NTEVQYTFMTWZiTzdRTjR1aWJaakFTTno0M1MyRmtENTVVcQ?oc=5"
-        },
-        {
-          "date": "2026-12-19",
-          "title": "[실버 팰리스] “일 잘하네” 5성 선택권 쏘고 개선 나섰다 - 게임톡",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05WDZ1UkU4S0dFN3NfM3pVZEZJVzk0d1owU3BlemM1NHo0UHN2cjhpZXNzM0g2eUZrck9JeFFWMWs4bFlkYjRpYVdzU3Z3b0ZlcDlTcEY4MW51c0paSjI1Q21XVnQ3SXhlalZLdg?oc=5"
-        },
-        {
-          "date": "2026-12-19",
-          "title": "5성 캐릭터·동기 선택권에 모집권 30개까지! 엘리멘타 '실버 팰리스', 출시 후 첫 스튜디오 편지 공개 - 디시인사이드",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE14Z3RvWHRteUcxZnlCM1JqUnptZDlVVENyNmcyQzdYSm1DRXo4S1JpWm9XM2RDY0Z0enJ1d0VaRV9hT0pMVEV6ai1EY0QzNjg1MnVvLWlNUQ?oc=5"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "콘솔급 완성도 갖춘 엘리멘타 ‘실버 팰리스’...추리·오픈월드 요소 아쉬워 - 파이낸셜투데이",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rSzhKaDBVeFBGd0J0VGNmc2tPZTU0NUxKNFduRzFvTDdoeThxLTJ3QXRVbGstNm0xR0VaNlR6UW5BX0xtUG9RS1k2TGJHaXBzX0xyQVZPRTJFWHg0VllxOGx1TmpwRUljNHfSAW5BVV95cUxQTlZhUHVSZnpLOHRLaUJ2QlBlcTQwYlNFM0p5LWVKRUtkMFVDVmlYd2kwRWtaUDRkMmhaaFBheGdleUVHVkRnN04zSEFLNVRXT2YybzlZZTVXVUVSUk1BMGxITkdCNzdyREZMUlItZw?oc=5"
         }
       ]
     },
@@ -268,6 +273,16 @@
       "releaseNote": "출시일 미정. TGS 2026에서 첫 시연. CBT는 올해 내 어려울 전망",
       "confidence": "medium",
       "news": [
+        {
+          "date": "2026-12-22",
+          "title": "넥슨코리아, 글로벌 경영체제 재편…강대현·이승면 공동대표 체제 구축 - 청년일보",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vUFZrZ1FwaHBlSWg4emVjWFdzNzhuaktIN200X0RwUlJFOHptMjVTbEZWaXF4R19zZjNjYnJnUjEwbVc0dXRWWllNLVltS0JJbkhyU1JMb05acG5MUVc4UTNYR0pUWUk?oc=5"
+        },
+        {
+          "date": "2026-12-22",
+          "title": "넥슨코리아, 강대현 연임·이승면 신임 공동대표 내정 - 톱데일리",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZM2c5X3hLLTZ6MkVkZE1lRFg0dmNBckh1U05vRUY3aFB3Y1JyaDA5SE1DeXdsWVVvR1A3RVQ3bi16all6OUQ3eGNEZUtXQWdT?oc=5"
+        },
         {
           "date": "2026-12-08",
           "title": "넥슨 신작 ‘파레이돌리아’, AGF 2026서 이세계 일상과 전투 매력 알렸다 - 넥슨 뉴스룸",
@@ -332,16 +347,6 @@
           "date": "2026-11-25",
           "title": "넥슨, 신작 ‘파레이돌리아’ AGF 2026 부스 프로그램 공개! - 넥슨 뉴스룸",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ueXFUbkdfM3dKVF9OTjVCZ0tRc0lwMHlsN3E1WXFQUm1OdklHcVFZZDlzZlg5WUZIUHAyUWVITWh1a0F6NVROTHRoVm95a0l0MG53MUtBaTdoRThVT3lv?oc=5"
-        },
-        {
-          "date": "2026-11-17",
-          "title": "[프리뷰] MMORPG로 확장한 ‘템빨: 오버기어드’ - 인벤",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdDZZejBhSllZRGZSM0xfbWpFM1BhZEt0ZENob2xwNHlBT3N2NlM1a3VMemlWWkRVWFpORXhULVJXdmxoSVJMTzBxem1Kckg5Y3ZLX3diNFBiNTYtbU04aHdxbVJjVk5FTTMzcHFLbmRuazBmaG1VaEFpcmg3dUd0eGFNcXR4d2Z4ZTB0Qg?oc=5"
-        },
-        {
-          "date": "2026-11-11",
-          "title": "[요즘 넥슨게임즈] 블루아카 5주년→ 파레이돌리아 시연 바통 - 게임와이",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NWUttTDhOdlVZZ0xlUjFxLVNpeWhhMEtpLXdqYXBPRDlHZFJJVF9EaUxRa1VHamZST3FfaHdVb3I5V2R0N3VPLWlJaTNNeEtoV3IxUGU2VUp4RmhfNzlWR3BMc2NNQdIBakFVX3lxTE9MZFhlTVlvX256bUhkUFRSVno4cVBHbkdUQlZUM3BqVTdCOEtGTGRHUjdXRE5mdnkxb1ZXWThMRGVlTkVRd2pURE8wWHN6amFMN04tc2RhTnkyYWNYNERrUG5VaEloV0NGQmc?oc=5"
         }
       ]
     }
