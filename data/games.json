@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "games": [
     {
       "id": "azur-promilia",
@@ -19,6 +19,21 @@
       "releaseNote": "한국·일본·대만·중국 출시. 영어판은 2027년 여름 오픈 베타 예정",
       "confidence": "high",
       "news": [
+        {
+          "date": "2026-12-24",
+          "title": "「아주르 프로밀리아」 | 겨울 특별 PV - Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5wR0EwQ3h2S3FSMExZalZRWGpsTnR6dzlyY3VNTGJMMEV4RzJMZ3RQbGhTd1pLQWtOTjRF?oc=5"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "아주르 프로밀리아, 효율적 단조로 빠른 장비 종결하기 - 게임플",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LUTY5aUprNzBseFNYa1RXaWZEQzJXQjNVMHo2ZzNoVDFDUE9tWjBfemFrbFZUU2dienBWVXpJV1NmTlJVTFVNUUh2bFZTTjZxelhWd3luQzVSRkIwOGJLaDhURXh0c1hyTzNzRQ?oc=5"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "기반 탄탄해진 넥슨, 2027년 '할 게임' 더 늘린다 - 게임플",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sajc5NWF6bHRsNWNOUllQYWdpOUpyX2hicE9CZ0g2RnJBMDlqWGJmMks2WDJtV0pzbGpxdktQYlJwbHhycllGX2tjQXozX1FhX1UtTjJhOWNqTlhLMDZJVlh2YURfcHBKcXR6Zw?oc=5"
+        },
         {
           "date": "2026-12-22",
           "title": "내 딜러 조합은? 아주르 프로밀리아 핵심 6종 파티 총정리 - 게임플",
@@ -78,21 +93,6 @@
           "date": "2026-12-20",
           "title": "[2026게임결산] 직접 쓴 124개 리뷰로 엄선한 글로벌e '올해의 게임' - 글로벌E",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DdGNxZGd4ZGtrUzVvNTV4WGVwcVkybWZ2R3RMVVJiU0lMSFhtamVzV0RtZ0tOV3NtZ3R4T2hlMnBiZ2Y1NU9VVzl3ZkJDR3lBb25CYjBsc3dTblVIZ1RxTWhoMjFXemRpeXA00gFvQVVfeXFMTUEtTVpjc0lGOEJ2dFpweEp3ZWxSYjlsUC01Wm43STVCV1lDUjRqSzJFMWVRcEo3LVJDbWJNZllLaTcwODQzbUJFTy1oU0ZEc1lGemFlRXZvNE9VVTJ2TXNUemo3Rm5CRHoySHhWZ2Fr?oc=5"
-        },
-        {
-          "date": "2026-12-19",
-          "title": "[PC방] 12월 4주, '아주르 프로밀리아' 신규 캐릭터 '치요' 만나자…넥슨 외 3가지 게임 - 신아일보",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOajlJT0pncmp4TmdodXY1QVVZSUpOeFB1OXk1a2dPOHRDYmdKTmtXOEc1OEF0UG5NRnN5OUN3bDRKWXdBT0hVcEM0STU3UEZGN1JQU2VxeDJyWUFiWnNFMjJKbU13Wm9HNXVNSklGaXo?oc=5"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "넥슨 ‘아주르 프로밀리아’, 신규 5성 캐릭터 ‘미나모토 치요’ 추가 - www.ppss.kr",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrNW9Wc0wzNHJwQzBnQzJORDdYX0U0eWJBS2EyZ1JLd2t3N3JzVmlIZjExRVljNGNuY2Q5REo5QkdzLVpiY0V3NlNFbV9sSml3dnduY3lCYWtMTTBBNXdvZFJkeGY?oc=5"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "넥슨 '히간', 연말 승부수는 '납치된 아이돌'…집안 경쟁작에 '맞불' - 뉴스프리존",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpd3FhN0lGLWVCdXUtRVZXNXVTR29EV2pSamhKcTR3ZlRBam5LYTBuci1sR3lzZlVrellVRjRCX2tqTkFkRU01TnlqdTFHTWpGV09YNVBWdjc4ejR2TjI0N0NjRVNyVl9vS1JaV01oeEJyUVXSAXdBVV95cUxPb1pFMGZmUno1ZUVSbEM5bDBtXzhWSTZGWkxJRTFUaWRKLWRyRVZrME84Zkd2enUxMjJtS3VCNkJqNHN0YXdaZGFHSmhQSDBRZnRnUVh4MU5xdmFaYnhwMnN2YnRfZzFFMGx3TnRiQjl6QjFIOWk4dw?oc=5"
         }
       ]
     },
@@ -117,6 +117,11 @@
           "date": "2026-12-23",
           "title": "넷이즈 게임 3종 서비스 종료...'무한대' 집중 위해? - 갤러리",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FNnZiZENNaThaU2RYb25WMEM5T2JtWjBwODhoUUd5bm5hSXhnLWtMWTNVTktzX3J2UVJoYk9sZFkzYzhJckxqNWk5czhuV2FudnVkOW53WVVUR0lZWGo4WHVvM041VC1naE9uMlV1VQ?oc=5"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "넷이즈 게임 3종 서비스 종료...'무한대' 집중 위해? - 게임와이",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTQWRLYWRYUjF1SFUwQ0ppSm9iMUtkUXE1Y1Y3QzRSR3dySExVOEd0WVVLaksxeC1wTzM4aGNaZVNNXzhfcUNlX0JTVVZOend4UnNCM1BUcGc4cUszR1duYm1OZW81UWPSAWtBVV95cUxPSHUwa1F6Y2V4alpjd3dIb2NuQXpfeG0zVzNuUXdnZWJfbVFjbmNVZ2lwV1cxS0Z1ZElCTzVwZFAzTVRZUlQ4V2ljQk5lRkxXWmZabFpCOTNrNW1LWE9GZ1JValRSUzUwZ2tTNA?oc=5"
         },
         {
           "date": "2026-12-08",
@@ -179,6 +184,11 @@
       "releaseNote": "글로벌 정식 출시 (PC·PS5·iOS·Android). 12/4~6 AGF 2026 스폰서 참가, 사전예약 진행 중",
       "confidence": "high",
       "news": [
+        {
+          "date": "2026-12-25",
+          "title": "엘리멘타 '실버 팰리스', 동화와 현실 사이를 걷는 탐정의 발자취 - 게임뷰",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2Z1ROMjNFSnRpeHdRY3FrR1ZMLUk5bzhic0lmLTc3a1JYcEx4aDd3N0RSV1VrTzZQZ3Z1SjduZS1PeGkwOWFKLVBBMHlqUXIxcnVlS2FkcXZZc1VlTVBhUGJRVVFsNm5wQmc?oc=5"
+        },
         {
           "date": "2026-12-23",
           "title": "성능 쌀먹팟 가능! 엘리멘타 '실버 팰리스' 탐정 가이드 - www.duckhub.co.kr",
@@ -248,11 +258,6 @@
           "date": "2026-12-20",
           "title": "엘리멘타 '실버 팰리스' 탐정들의 목소리에 응답, 개선 방향 공개 - 게임뷰",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95QU01LWxqT2JiQlZRMFM4aXVIU25lYmN1MHdPYW1kRlVrU3RHaHY5R2JCMzN1YjVnVEpEal9fS0hvbl9EbVZYLUpocDFkc0ZlanNER29IeVNxY2hWLTNvWThVV1RvWU43akE?oc=5"
-        },
-        {
-          "date": "2026-12-20",
-          "title": "한국이 일본 제쳤다...'실버 팰리스' 합산 매출 2위 - 게임와이",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GaVRpaDdBRElobk5KTkxfaWNuajhCQTUzV3g1OHZyZWZLMkdnOG5BdW9hZFdUekF2Y3NVLXB5QjU4VDdwMXpRbkphY3B5Yk9TYzh6N3FwSVRYcWFvU1VEWjFEenZubEXSAWtBVV95cUxPOE1UbnQyYzk4YTY1b2RManFTdzA5amZQeXJoZWRKa2hYS3ZyX2NncnpPamtJUGFwWGZaRnhtbFpuVWpvYnVFUnFzVDlSY01lXzhuTEZmbjRZY2ZmUHdITkVZbEgtRnlvWElxZw?oc=5"
         }
       ]
     },
@@ -309,6 +314,11 @@
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94ak9vSURNc3V4QjBHQ2stSEI0S2hvSDRzU2dIVU4wY3BXajJaMkt5ZlJDZm1Ga1V5ejQ4VVBnVmMtSjJSMzM4RE9faVROUTlOSzBGUF9aZzdGd2ZrUncyZGlOaVZma3RXb253dDdR?oc=5"
         },
         {
+          "date": "2026-12-03",
+          "title": "넥슨, AGF 2026 참가…'파레이돌리아' 개발진 현장 소통 나선다 - 넥슨 뉴스룸",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wSlVFRDliVmREZmowT1dKdHhCZXVUZGUxdkJqcXJ5RnIzcF9kVzN1OEtMMnBQb3FqZi0xa2hrbFBqX0hzTTRTUGV0U3djRDZpRVhuSTNZY2haQVFyYVA0?oc=5"
+        },
+        {
           "date": "2026-12-02",
           "title": "넥슨 신작 '파레이돌리아', AGF 2026서 한국어 시연 첫 공개 - 티뉴스",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82QkdyaU5DUVc5U3ZwdjhnbThRRlNYTHZzb0lqVUtfdmNVVHVDa2lQaDJZRjRFbGN6dUtBR08xTjg4YkJOYlUxRU9pQ1ZzNlI4OU9BTE9WT3p6LXFoSUg1bms5ZVg0dw?oc=5"
@@ -342,11 +352,6 @@
           "date": "2026-11-25",
           "title": "넥슨, 신작 ‘파레이돌리아’ AGF 2026 부스 프로그램 공개 - 시사뉴스",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE92c2lNMmZ1TTRpenB1aHFaaVlDdmVFNzZYNHkxQVJGQUlnMFZnRVBUSG5hTTdHWWozSUpwTTN2MVlMZUxxTkFMaXRwYjA1ZWwzd3hLa2QySUFyVFFGMDZCZExfYw?oc=5"
-        },
-        {
-          "date": "2026-11-25",
-          "title": "넥슨, 신작 ‘파레이돌리아’ AGF 2026 부스 프로그램 공개! - 넥슨 뉴스룸",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ueXFUbkdfM3dKVF9OTjVCZ0tRc0lwMHlsN3E1WXFQUm1OdklHcVFZZDlzZlg5WUZIUHAyUWVITWh1a0F6NVROTHRoVm95a0l0MG53MUtBaTdoRThVT3lv?oc=5"
         }
       ]
     }
