@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "games": [
     {
       "id": "azur-promilia",
@@ -19,6 +19,16 @@
       "releaseNote": "한국·일본·대만·중국 출시. 영어판은 2027년 여름 오픈 베타 예정",
       "confidence": "high",
       "news": [
+        {
+          "date": "2026-12-25",
+          "title": "[겜별사] 캐릭터 매력에 전투 손맛까지…기본에 충실한 '아주르 프로밀리아' - 아이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE43OEljZEtQQjRRUkV4VDRWd19vaHJKMlBrSWQtdjgyQXdMazVaOUhLZ1RrZndZa3Q3bTlidFZhVG9CZkZjS2hOR0NoWQ?oc=5"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "구구가 전하는 첫 번째 겨울 인사… 넥슨 '아주르 프로밀리아', 겨울 특별 PV 공개 - 디시인사이드",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBLQ1pJYmpQak43czJTNFg3MlN1ZDd4djh0Tmh1c096clR4NlFBQmo0cmJ0N3lCa0w4SlczMk1uUm4zdFJKd3ZyV3kyckJzanVqcEYtZ1Zfbw?oc=5"
+        },
         {
           "date": "2026-12-24",
           "title": "「아주르 프로밀리아」 | 겨울 특별 PV - Howl.link",
@@ -83,16 +93,6 @@
           "date": "2026-12-21",
           "title": "넥슨뮤지엄, 24~27일 크리스마스 이벤트 개최…코스프레 관람객 무료입장 - 워크투데이",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZdDhzOHdtWnVWRWUtVjctVEQ4Tmx4U1VSQmI2dTFtRl9LV01Yand5cTJfcW1XTHViRFZyaGpNUTJvTEJEcUJQd0xWNjE2WElLaDNPSG84ZmlJMU9uQW5ZS2k3VlI4c3hlX3lhcQ?oc=5"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "[2026년 결산-게임] 넥슨·크래프톤 최대 실적…‘붉은사막’ 700만장 - 한국금융경제신문",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yUktaci1ZUzdEdkpQbkVaaEloSE1jVVg4NXBLT056eU5yenVmbUNTMklBU1p5djRpMk55aEwwYmpXWU5JemtaQXFqQ0RrQlowd2JVdHlobE96Wk1JVmJJYTE1VDRqRkNnZ1lfRdIBcEFVX3lxTFBPYlNrZ01WT1lXdEFKY1A5YV81M2ktZHFtcmd4WEplRTh4MWhmbC1lRFlNVWFOVkJiZDRxY1g1TnQ4S1A4Q2tLZzl1dTlzOXpaWDRQTlVGei0wejFnUm9hQm1lTmRTc1FwS3FTZ2h1Rmk?oc=5"
-        },
-        {
-          "date": "2026-12-20",
-          "title": "[2026게임결산] 직접 쓴 124개 리뷰로 엄선한 글로벌e '올해의 게임' - 글로벌E",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DdGNxZGd4ZGtrUzVvNTV4WGVwcVkybWZ2R3RMVVJiU0lMSFhtamVzV0RtZ0tOV3NtZ3R4T2hlMnBiZ2Y1NU9VVzl3ZkJDR3lBb25CYjBsc3dTblVIZ1RxTWhoMjFXemRpeXA00gFvQVVfeXFMTUEtTVpjc0lGOEJ2dFpweEp3ZWxSYjlsUC01Wm43STVCV1lDUjRqSzJFMWVRcEo3LVJDbWJNZllLaTcwODQzbUJFTy1oU0ZEc1lGemFlRXZvNE9VVTJ2TXNUemo3Rm5CRHoySHhWZ2Fr?oc=5"
         }
       ]
     },
@@ -220,6 +220,11 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QamhXaUgwXzhjWkFIV0x4NTFZT3Vtakp3Z0NxU19vRmR6SExjWXU0RnlQcS1STU0xcGNZNV9SbmhERUJ0ZVFNRjBCdllXVlNRWGg2OEw0TlRvOHo0b2wwQmV6Mnd1ZzBiTmc?oc=5"
         },
         {
+          "date": "2026-12-22",
+          "title": "한국이 일본 제쳤다...'실버 팰리스' 합산 매출 2위 - 게임와이",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GaVRpaDdBRElobk5KTkxfaWNuajhCQTUzV3g1OHZyZWZLMkdnOG5BdW9hZFdUekF2Y3NVLXB5QjU4VDdwMXpRbkphY3B5Yk9TYzh6N3FwSVRYcWFvU1VEWjFEenZubEXSAWtBVV95cUxPOE1UbnQyYzk4YTY1b2RManFTdzA5amZQeXJoZWRKa2hYS3ZyX2NncnpPamtJUGFwWGZaRnhtbFpuVWpvYnVFUnFzVDlSY01lXzhuTEZmbjRZY2ZmUHdITkVZbEgtRnlvWElxZw?oc=5"
+        },
+        {
           "date": "2026-12-21",
           "title": "[리뷰] 추리로 차별화한 '실버 팰리스'…이야기의 힘 돋보여 - 연합뉴스 한민족센터",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oU09aanZNWmNuakVGeGprS2hVYi1IbXBvNnZTeXhfZDFCblRvZ1lUdnVRdVJzTTJjME4yU3pyNl9Fb1VWNTdyUzVSTzJORnM5TkxmU2dnNzU2Tl90MjR6T283SWVMVWp6WTBzbm9Oc1cyb2lM?oc=5"
@@ -253,11 +258,6 @@
           "date": "2026-12-21",
           "title": "다시 만난 그날의 애슐리… 엘리멘타 '실버 팰리스', '신임 조수' 의상 소개 - 디시인사이드",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nV3FuMWduOUVzVGtCSDd0MVk4TU9oZk00UnJZUjd6dEVnVVM4RW8yeXV4QnRQSTF0SzBEa3RIS0VZOTRkT0lIZHJ1bDVrU2RHR0I2N21Wdw?oc=5"
-        },
-        {
-          "date": "2026-12-20",
-          "title": "엘리멘타 '실버 팰리스' 탐정들의 목소리에 응답, 개선 방향 공개 - 게임뷰",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95QU01LWxqT2JiQlZRMFM4aXVIU25lYmN1MHdPYW1kRlVrU3RHaHY5R2JCMzN1YjVnVEpEal9fS0hvbl9EbVZYLUpocDFkc0ZlanNER29IeVNxY2hWLTNvWThVV1RvWU43akE?oc=5"
         }
       ]
     },
