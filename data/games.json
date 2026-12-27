@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "games": [
     {
       "id": "azur-promilia",
@@ -19,6 +19,11 @@
       "releaseNote": "한국·일본·대만·중국 출시. 영어판은 2027년 여름 오픈 베타 예정",
       "confidence": "high",
       "news": [
+        {
+          "date": "2026-12-26",
+          "title": "아주르 프로밀리아 리뷰, 탐험 게임인 줄 알았더니 전투 손맛이 기대 이상이었다 - 위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VU1hCbDdTcVFwd2hVU0NkeUFvT0hLRGxjN05vanJJRDYzLUowOVVNOU1kQzdMVmNCQkE5cGdQUTZmYkxySDFJV000Nk9xNG5jZW5QaFJn?oc=5"
+        },
         {
           "date": "2026-12-25",
           "title": "[겜별사] 캐릭터 매력에 전투 손맛까지…기본에 충실한 '아주르 프로밀리아' - 아이뉴스24",
@@ -88,11 +93,6 @@
           "date": "2026-12-21",
           "title": "넥슨뮤지엄, 크리스마스 맞아 특별 이벤트 개최…코스프레 무료입장 - 뉴스투데이",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00amJKdVdKdHhzelo3VXY3RnJwWlp3ZVViQkhOMVRBQ3c1Vzk3MWFiaWxfbERoYmtaU1h1TjBUWGFVR3JhTkFpLTQzZTdaMWR5ZmtnM3dwaGVySFQ5cHc?oc=5"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "넥슨뮤지엄, 24~27일 크리스마스 이벤트 개최…코스프레 관람객 무료입장 - 워크투데이",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZdDhzOHdtWnVWRWUtVjctVEQ4Tmx4U1VSQmI2dTFtRl9LV01Yand5cTJfcW1XTHViRFZyaGpNUTJvTEJEcUJQd0xWNjE2WElLaDNPSG84ZmlJMU9uQW5ZS2k3VlI4c3hlX3lhcQ?oc=5"
         }
       ]
     },
@@ -132,6 +132,11 @@
           "date": "2026-12-08",
           "title": "연운, TGA 2026 최고의 모바일 게임 후보 선정 - 인벤",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6N0ZwUXJjX3owamFubWZjVXhKLUhOcjlJRDFSV2NvdnFWdzdnMlI0T2hYN0xBLXFUOXViMlBVd0xldFFXZS0tWTRGY2pwV0RLQksyMmRKcnpJNjNUZERYRFpxVHY4eUJ1WnZBanJJTm9DZw?oc=5"
+        },
+        {
+          "date": "2026-11-12",
+          "title": "넷이즈게임즈, 지스타 2026 부스 3곳 운영한다 - 인벤",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR1JpNmxxY3BBbXdqRU1OZ09rSlNLQzg2OXNrQnB6elVxRm9hVEFSaUVaclFTblBHamdTV3d1eXRCZ1pueXhESUlMd05vUEtHdEUta3pmZ2NESkhHdWtJS1JXbnMwdDkzWEFtUGtnNm1uYUFEeGNWUXlORUxXNGJuVlJCOGtrdTZuclBxWnZvdVhsemprd2MwMXA3bDd1cDBF?oc=5"
         },
         {
           "date": "2026-09-03",
