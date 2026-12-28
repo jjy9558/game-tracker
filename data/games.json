@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "games": [
     {
       "id": "azur-promilia",
@@ -19,6 +19,11 @@
       "releaseNote": "한국·일본·대만·중국 출시. 영어판은 2027년 여름 오픈 베타 예정",
       "confidence": "high",
       "news": [
+        {
+          "date": "2026-12-28",
+          "title": "넥슨 ‘아주르 프로밀리아’, 신규 5성 ‘정향’ 첫 공개 - 게임뷰",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VYzRWeWFSNDBfOW9fOHBkVzZhT3lvR2JvRWc0Wm1pV2dnSXRsTTR2OU9XdkhETWxvV25lLW5qOTRvQlhzR0NTWVpPUk9wRWcxUHhMeEE4RVZLMGE1bHp1c2tTbWdxbnRxZEE?oc=5"
+        },
         {
           "date": "2026-12-26",
           "title": "아주르 프로밀리아 리뷰, 탐험 게임인 줄 알았더니 전투 손맛이 기대 이상이었다 - 위키트리",
@@ -88,11 +93,6 @@
           "date": "2026-12-21",
           "title": "아주르 프로밀리아 키보 최강 티어표｜먼저 키울 추천 키보 - GamsGo",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzb09qTGp3ak12alFIeGxxUHEzXzJLS3VWVXZHTVVRWlFUWmZ6eFVIbEU2dlFpeHNkc1psU1N1ZEZzYzVjc0pucGZPX2Q5aHFQVDg1dFktNmY?oc=5"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "넥슨뮤지엄, 크리스마스 맞아 특별 이벤트 개최…코스프레 무료입장 - 뉴스투데이",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00amJKdVdKdHhzelo3VXY3RnJwWlp3ZVViQkhOMVRBQ3c1Vzk3MWFiaWxfbERoYmtaU1h1TjBUWGFVR3JhTkFpLTQzZTdaMWR5ZmtnM3dwaGVySFQ5cHc?oc=5"
         }
       ]
     },
@@ -190,6 +190,11 @@
       "confidence": "high",
       "news": [
         {
+          "date": "2026-12-28",
+          "title": "[ZD e게임] 추리 입은 잔혹동화 오픈월드…엘리멘타 '실버 팰리스' - 지디넷코리아",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iMkhob1Z5NXh2elpFRVVFMHJab2RTUWNPdUl0Z1NqUVM5d3k1MHJmeHFaU2IzQnhpUHRjWUJXT2ViTTcyX2NJZ1YxSWozRWh3dmdkRlZB?oc=5"
+        },
+        {
           "date": "2026-12-25",
           "title": "엘리멘타 '실버 팰리스', 동화와 현실 사이를 걷는 탐정의 발자취 - 게임뷰",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2Z1ROMjNFSnRpeHdRY3FrR1ZMLUk5bzhic0lmLTc3a1JYcEx4aDd3N0RSV1VrTzZQZ3Z1SjduZS1PeGkwOWFKLVBBMHlqUXIxcnVlS2FkcXZZc1VlTVBhUGJRVVFsNm5wQmc?oc=5"
@@ -258,11 +263,6 @@
           "date": "2026-12-21",
           "title": "두 특별 점원의 정체는? 엘리멘타 '실버 팰리스', 공식 굿즈 스토어 오픈 예고 - 디시인사이드",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5fSnVUTGFRaWxZMmRGSDJ5Uk5obGctSTlmcnZXQ3YyWEdocV9nNEo5MzV4Z3NqSUJZYlN3Z3lyZ3VWUDN2RkJCQklrcUY2ZzNOMlZRRk83Zw?oc=5"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "다시 만난 그날의 애슐리… 엘리멘타 '실버 팰리스', '신임 조수' 의상 소개 - 디시인사이드",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nV3FuMWduOUVzVGtCSDd0MVk4TU9oZk00UnJZUjd6dEVnVVM4RW8yeXV4QnRQSTF0SzBEa3RIS0VZOTRkT0lIZHJ1bDVrU2RHR0I2N21Wdw?oc=5"
         }
       ]
     },
