@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "games": [
     {
       "id": "azur-promilia",
@@ -195,6 +195,16 @@
       "confidence": "high",
       "news": [
         {
+          "date": "2026-12-30",
+          "title": "엘리멘타 실버 팰리스, 규정 위반 계정 31만여 개 제재 - 뉴스투온",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fdXpNZC1YcG9QUG51MmVzb2hZc0ZNZzZMVndwMkthZUlSaGNsbE9Sak1rVkdTQTllTkNQbF92UXQ3aWxva0xrTlZ2eTQwZG5ycXF1b3FPZzlIV2JSVEN0cVBoaHNMUFdja19PRw?oc=5"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "[C109] 빅사이트 안 백은의 성, 엘리멘타 '실버 팰리스' 코믹마켓 현장 - www.duckhub.co.kr",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80U0stT1Uyel9sQjctaWVEY1A4dzQ3X3lyODZ6aHpiajQxLXdpVTV4Yl93Ti1ZWGxaU3pkU3VBVlRSaTJkX01PU1R0SE9VaEkwT195QzI4WlgydE1QZ1BURjlGdDRYbmVOTVE?oc=5"
+        },
+        {
           "date": "2026-12-28",
           "title": "[ZD e게임] 추리 입은 잔혹동화 오픈월드…엘리멘타 '실버 팰리스' - 지디넷코리아",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iMkhob1Z5NXh2elpFRVVFMHJab2RTUWNPdUl0Z1NqUVM5d3k1MHJmeHFaU2IzQnhpUHRjWUJXT2ViTTcyX2NJZ1YxSWozRWh3dmdkRlZB?oc=5"
@@ -258,16 +268,6 @@
           "date": "2026-12-21",
           "title": "엘리멘타 실버 팰리스, 개선 약속 후 구글 매출 2위 - 뉴스투온",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95X2dCMjUxMlNQUlRZOUh4NUJUUGhCNHNaTDh2VVJmVzJSMXE0WXI5bTY1ZDJPZ0RtX2puZGplN0wyTlJNMU1iWjFUQjFTSzdpTmV3bEJfT3JnUlZadnpSR0d5VHhtSnRDc0M2RQ?oc=5"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "엘리멘타 신작 '실버 팰리스' 구글 플레이 매출 2위 기록... '마비노기 모바일'도 상위권 재진입 - 게임포커스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sZXkxREdzRkRGSFUxNEF5cXRvV2o5bV9nZjNaTTVyZGQ5ckc4LUpmTHZBaTBBRm5PQzM2N1hPY3UwMFdjSVBHd1hzN3BvclhNUkx2WGVDNl8yRUVFWTdyQg?oc=5"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "두 특별 점원의 정체는? 엘리멘타 '실버 팰리스', 공식 굿즈 스토어 오픈 예고 - 디시인사이드",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5fSnVUTGFRaWxZMmRGSDJ5Uk5obGctSTlmcnZXQ3YyWEdocV9nNEo5MzV4Z3NqSUJZYlN3Z3lyZ3VWUDN2RkJCQklrcUY2ZzNOMlZRRk83Zw?oc=5"
         }
       ]
     },
