@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "games": [
     {
       "id": "azur-promilia",
@@ -19,6 +19,16 @@
       "releaseNote": "한국·일본·대만·중국 출시. 영어판은 2027년 여름 오픈 베타 예정",
       "confidence": "high",
       "news": [
+        {
+          "date": "2027-01-01",
+          "title": "넥슨 ‘아주르’, 1.1 업데이트에 5성 선택권 추가·오두막 확대 - 게임뷰",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zVkNUa0dOTlhEalpCZzZRdTZ6OHZHaFNJTzZ2NjNNYkRVdzE0UFJGSFZfQ0xIWktKUzZYQUg4LVhZeEVmX004Y29aRmlwLVBpNEZ3U0tXbmVPZC1aQUJVNTNCejZzRW4yeWc?oc=5"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "넥슨 아주르 프로밀리아, 신규 5성 캐릭터 미나모토 치요 업데이트 : 전체뉴스 - 헝그리앱",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd0ZlSjNFWWVVTFpwUTQ5MjhFTVhNdktXRjZ0M3NpVU9hMHJSUGc2VE02SnhUU1BONjk0RGE3LXhEZzg5M0VoY3BFQjlxRVE2WUxKcjRyaXUtQWt5eDBXb1FFbHM5VkRJNHA5dHo2NVZrM1cyemJMR2ZwM2JpVVdERlhmNGJqQVFLekhRYm42UQ?oc=5"
+        },
         {
           "date": "2026-12-30",
           "title": "[아주르 프로밀리아] 1.1 버전에서 환골탈태합니다 - 게임톡",
@@ -83,16 +93,6 @@
           "date": "2026-12-22",
           "title": "내 딜러 조합은? 아주르 프로밀리아 핵심 6종 파티 총정리 - 게임플",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00RENLOXg4UFBSVlpkNlo0S0RuY05fSjJBcXlSUFlXSDc5SjdmNjFIUHFJV2xTSzl4SHFMeHlzWFAyUE4yNThxdGpicE5ISjkybE5zODBoWHBfckZEbHdLaFlzaHdkNDZ6U3hIRw?oc=5"
-        },
-        {
-          "date": "2026-12-22",
-          "title": "넥슨 ‘아주르 프로밀리아’ 장비 가이드, 강화부터 치요·도산소옥 추천까지 - 게임뷰",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BcFNmX2NwbEhSVUhFRXhkQ1lTeXJiUzdMSUJKZnBBNXNUbjQtWEgyWTFXVlZXTjNxcGpKSmtNVlJJZ1d1Z3JIeElCQks1bHl6X3dBcXdaODg4TDFkUUc0Zzk3SjFnTnRVQWc?oc=5"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "넥슨뮤지엄, 연말 맞아 ‘크리스마스 N 넥슨뮤지엄’ 이벤트 연다 - 넥슨 뉴스룸",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xMFRxNEk5bFFpck80OTh6Y0ZvWVpyLW9tUlVibXdHTExKVDJZV25ONXhzaUFRSmZUMFo0U2ktekdGMlkzbGpPWFVPXy0tcUxGSV9tc1l4b1VkNThNc0Jv?oc=5"
         }
       ]
     },
@@ -205,6 +205,11 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PYllsUTMwOWh5N21jU05zX1pvSVhqdzFsd0JUM01MN1Z3Q2gyVy1BSWV0LTBjZFpGaVhicUh4QlhfdWZoN0VkQ09EVzk3aDdfd0E5d1NKd2NrSTcwZ0NEVWJITnQyejBMREE?oc=5"
         },
         {
+          "date": "2026-12-31",
+          "title": "엘리멘타 '실버 팰리스', 전투 관련 오류 수정 및 향후 개선 방향 발표 - www.duckhub.co.kr",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jOHU3cUJDZlN2YzI4QUtBajRTOWdoYzNFU0tDN0FZTzhEbGxLSGludDhxVTIzR3ZTQW8tOEtUaXVwWTZwNFpxcTluajllbjNJZHA0bDBQeHU2dGNmQkFTLUt6ZzRoTGdPdGc?oc=5"
+        },
+        {
           "date": "2026-12-30",
           "title": "엘리멘타 실버 팰리스, 규정 위반 계정 31만여 개 제재 - 뉴스투온",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fdXpNZC1YcG9QUG51MmVzb2hZc0ZNZzZMVndwMkthZUlSaGNsbE9Sak1rVkdTQTllTkNQbF92UXQ3aWxva0xrTlZ2eTQwZG5ycXF1b3FPZzlIV2JSVEN0cVBoaHNMUFdja19PRw?oc=5"
@@ -268,11 +273,6 @@
           "date": "2026-12-22",
           "title": "한국이 일본 제쳤다...'실버 팰리스' 합산 매출 2위 - 게임와이",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GaVRpaDdBRElobk5KTkxfaWNuajhCQTUzV3g1OHZyZWZLMkdnOG5BdW9hZFdUekF2Y3NVLXB5QjU4VDdwMXpRbkphY3B5Yk9TYzh6N3FwSVRYcWFvU1VEWjFEenZubEXSAWtBVV95cUxPOE1UbnQyYzk4YTY1b2RManFTdzA5amZQeXJoZWRKa2hYS3ZyX2NncnpPamtJUGFwWGZaRnhtbFpuVWpvYnVFUnFzVDlSY01lXzhuTEZmbjRZY2ZmUHdITkVZbEgtRnlvWElxZw?oc=5"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "[리뷰] 추리로 차별화한 '실버 팰리스'…이야기의 힘 돋보여 - 연합뉴스 한민족센터",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oU09aanZNWmNuakVGeGprS2hVYi1IbXBvNnZTeXhfZDFCblRvZ1lUdnVRdVJzTTJjME4yU3pyNl9Fb1VWNTdyUzVSTzJORnM5TkxmU2dnNzU2Tl90MjR6T283SWVMVWp6WTBzbm9Oc1cyb2lM?oc=5"
         }
       ]
     },
