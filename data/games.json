@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "games": [
     {
       "id": "azur-promilia",
@@ -75,6 +75,11 @@
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBOVVp5TkJuQVp4ZGg4NW5JZUpHTzNwYVo0aENtdE1MMjRuUVo5aXBpS0pjM2VEbUR0NEFj?oc=5"
         },
         {
+          "date": "2026-12-25",
+          "title": "구구가 전하는 첫 번째 겨울 인사… 넥슨 '아주르 프로밀리아', 겨울 특별 PV 공개 - www.duckhub.co.kr",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhVTEzb1Fod0RVazdxTHJYZDZNMENlMWpNYmNITy1jTkhWdzV0SS1CMjBWQlhNOVI4N2NQNk5CNkdVRy0tNG8xWnlSNFFiZFg2a1FwTEJnVHZCM29zaWM3djdYNENEcjZzbEE?oc=5"
+        },
+        {
           "date": "2026-12-24",
           "title": "「아주르 프로밀리아」 | 겨울 특별 PV - Howl.link",
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5wR0EwQ3h2S3FSMExZalZRWGpsTnR6dzlyY3VNTGJMMEV4RzJMZ3RQbGhTd1pLQWtOTjRF?oc=5"
@@ -88,11 +93,6 @@
           "date": "2026-12-24",
           "title": "기반 탄탄해진 넥슨, 2027년 '할 게임' 더 늘린다 - 게임플",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sajc5NWF6bHRsNWNOUllQYWdpOUpyX2hicE9CZ0g2RnJBMDlqWGJmMks2WDJtV0pzbGpxdktQYlJwbHhycllGX2tjQXozX1FhX1UtTjJhOWNqTlhLMDZJVlh2YURfcHBKcXR6Zw?oc=5"
-        },
-        {
-          "date": "2026-12-22",
-          "title": "내 딜러 조합은? 아주르 프로밀리아 핵심 6종 파티 총정리 - 게임플",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00RENLOXg4UFBSVlpkNlo0S0RuY05fSjJBcXlSUFlXSDc5SjdmNjFIUHFJV2xTSzl4SHFMeHlzWFAyUE4yNThxdGpicE5ISjkybE5zODBoWHBfckZEbHdLaFlzaHdkNDZ6U3hIRw?oc=5"
         }
       ]
     },
@@ -200,6 +200,11 @@
       "confidence": "high",
       "news": [
         {
+          "date": "2027-01-01",
+          "title": "붉은 장미와 함께 여는 2027년, 엘리멘타 '실버 팰리스' 새해 기념 일러스트 및 공식 라운지 이벤트 공개 - 갤러리",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vTUd6WlEyYkxCM0JhUmkxNEVRRFE2dDZieVlVelRoWUZvVVN0T0FWSzBTWEpLaGlyRUZHS1FlNWl6c1hiR185aG5GbTk1Vzk2VjdacjFfNjczNFR6RUxkU0ZZUnNqNEJnVklGWTY2bUVrNWJk?oc=5"
+        },
+        {
           "date": "2026-12-31",
           "title": "새해에도 이어지는 실버니아 탐방, 엘리멘타 '실버 팰리스' 가벼운 여행 가이드 이벤트 예고 - www.duckhub.co.kr",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PYllsUTMwOWh5N21jU05zX1pvSVhqdzFsd0JUM01MN1Z3Q2gyVy1BSWV0LTBjZFpGaVhicUh4QlhfdWZoN0VkQ09EVzk3aDdfd0E5d1NKd2NrSTcwZ0NEVWJITnQyejBMREE?oc=5"
@@ -208,6 +213,11 @@
           "date": "2026-12-31",
           "title": "엘리멘타 '실버 팰리스', 전투 관련 오류 수정 및 향후 개선 방향 발표 - www.duckhub.co.kr",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jOHU3cUJDZlN2YzI4QUtBajRTOWdoYzNFU0tDN0FZTzhEbGxLSGludDhxVTIzR3ZTQW8tOEtUaXVwWTZwNFpxcTluajllbjNJZHA0bDBQeHU2dGNmQkFTLUt6ZzRoTGdPdGc?oc=5"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "엘리멘타 실버 팰리스, TGA 2026에서 신규 예고편 공개...글로벌 사전예약 3,500만 명 돌파 : 전체뉴스 - 헝그리앱",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbmxXdVFBSmdnazdhOVQ1dFNSOUhsNndzd25SSXowcGh3SWlWMkNYX0k5dkd5WThSSE14WkN0NVR2YWhIdzRNQWNzTWxRRkxwLTgxVE5IMWZVejBOZjRqeGFHenJRSnJpd0VjN18yTTFhZXBhTVF0bkpXM2N6dFNHLUdxSkw3THd4Q1RUVmc5dw?oc=5"
         },
         {
           "date": "2026-12-30",
@@ -223,6 +233,11 @@
           "date": "2026-12-30",
           "title": "엘리멘타 신작 ‘실버 팰리스’, 새로운 서브컬처 히트작 될까 - 매경 게임진",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ybkJ1Q0VYZXd6VTBtc21OeVhpQ1d2MGE4c0NST3FqUk01ampOQ2RNeFduSThVczNKRGowUVM3d2FFZG8xWjdZV0NneHpyWW5n?oc=5"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "'실버 팰리스' 엘리멘타, 이번엔 아이돌 게임이다 - 게임와이",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GWlQtdkRzSGJzaE1lYjNPTWVzTE1wcWFFb1F4Nkg2a2NiaG5yd1lRM0xpVEpLVUxmaWZiOWtJM1MzMDRNMkNuNmNOUmx4eG8yOWNuZVBHa1hjQml5ZzFTSjR3VjkyTTjSAWtBVV95cUxNZ1hQcEhnZ1pHMnB3Ti1wdFZORW4zeW10elEwZmFOYTd3b0FnM0M3a25kZzVVa0RyMGIxdHp3cFRoSEZDc3V6UHpYRkNsTUs0TVlIRDdhalBPYnhDUWZ0YWxrS1NHUGNCRGFlYw?oc=5"
         },
         {
           "date": "2026-12-29",
@@ -258,21 +273,6 @@
           "date": "2026-12-22",
           "title": "글로벌 매출 70% 이상이 PC인데… 엘리멘타 '실버 팰리스', 첫 주말 국내 구글 매출 2위 - www.duckhub.co.kr",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzUzZPQXBlOEFVMG51ZEpZVUsyT1M5a2hYQWxhU21XZFJTWWpmWTlLY3R4bTdzMHlRZS10Sm9GeEZWd2pPQ0lhaEFTTUFSdHlZX1VTMVNqUmlVSHN1YnduMEszRlE3YVFhMXc?oc=5"
-        },
-        {
-          "date": "2026-12-22",
-          "title": "두 특별 점원의 정체는? 엘리멘타 '실버 팰리스', 공식 굿즈 스토어 오픈 예고 - www.duckhub.co.kr",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41WmxyTzFIWklNVDQyS1ZLVFIyQlNNRmhaS25FZ0FGVnQyYjRKX1pxb2tKazMyWUNVcF9ENFh1Q3ppWUhIQml3NmdDMmNkV1NEOTZ0alEtUk1GMkFZZms4ZjVXWlFESEU3MkE?oc=5"
-        },
-        {
-          "date": "2026-12-22",
-          "title": "실버니아가 현실에 찾아왔던 사흘간의 추억…엘리멘타 '실버 팰리스', AGF 2026 하이라이트 영상 공개 - www.duckhub.co.kr",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QamhXaUgwXzhjWkFIV0x4NTFZT3Vtakp3Z0NxU19vRmR6SExjWXU0RnlQcS1STU0xcGNZNV9SbmhERUJ0ZVFNRjBCdllXVlNRWGg2OEw0TlRvOHo0b2wwQmV6Mnd1ZzBiTmc?oc=5"
-        },
-        {
-          "date": "2026-12-22",
-          "title": "한국이 일본 제쳤다...'실버 팰리스' 합산 매출 2위 - 게임와이",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GaVRpaDdBRElobk5KTkxfaWNuajhCQTUzV3g1OHZyZWZLMkdnOG5BdW9hZFdUekF2Y3NVLXB5QjU4VDdwMXpRbkphY3B5Yk9TYzh6N3FwSVRYcWFvU1VEWjFEenZubEXSAWtBVV95cUxPOE1UbnQyYzk4YTY1b2RManFTdzA5amZQeXJoZWRKa2hYS3ZyX2NncnpPamtJUGFwWGZaRnhtbFpuVWpvYnVFUnFzVDlSY01lXzhuTEZmbjRZY2ZmUHdITkVZbEgtRnlvWElxZw?oc=5"
         }
       ]
     },
